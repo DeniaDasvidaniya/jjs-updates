@@ -20,9 +20,8 @@
     "incremental": true,
     "downloads": [
       {
-        "label": "百度网盘",
-        "url": "https://pan.baidu.com/s/1dl3CVXGH_xUpFtwPwMo0tg?pwd=4396",
-        "code": "4396"
+        "label": "谷歌云盘",
+        "url": "https://drive.google.com/drive/folders/10jvOzDTO6vBYqTT3uiVFd1c7hP8SK6Vp"
       }
     ],
     "ref": "crc-0.2.5"
@@ -42,6 +41,24 @@
     ]
   },
   "news": [
+    {
+      "id": "crc-gdrive-20261216",
+      "date": "2026-12-16",
+      "title": "CRC 版完整包改用谷歌云盘分发",
+      "summary": "原百度网盘链接已失效，今后完整安装包与免安装版改由谷歌云盘提供；已安装用户照常在线更新",
+      "body": "**JJS Atelier（CRC 版）**原有的百度网盘分享链接因被举报已失效，今后完整安装包与免安装版改用**谷歌云盘**发布（目录永久有效，新版本会直接放入其中）：\n\nhttps://drive.google.com/drive/folders/10jvOzDTO6vBYqTT3uiVFd1c7hP8SK6Vp\n\n- **已安装 CRC 版 JJS 的玩家不受影响**，后续版本仍可照常使用应用内在线更新，无需重新下载完整包。\n- 当前版本暂不显示谷歌云盘快捷按钮，如需下载请直接复制上方链接；下个版本起将直接提供快捷按钮。\n- 国内不便访问谷歌云盘、需要完整安装包的玩家，可进反馈群（937639385）联系作者获取。",
+      "accent": "#4c8bf5",
+      "pop": true,
+      "editions": [
+        "crc"
+      ],
+      "links": [
+        {
+          "label": "谷歌云盘",
+          "url": "https://drive.google.com/drive/folders/10jvOzDTO6vBYqTT3uiVFd1c7hP8SK6Vp"
+        }
+      ]
+    },
     {
       "id": "com3d2-0.3.0-manual",
       "date": "2026-12-03",
