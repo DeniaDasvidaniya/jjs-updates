@@ -1,0 +1,4715 @@
+{
+ "schema": 1,
+ "edition": "com3d25",
+ "version": "1.0.4",
+ "build": "20261230_013924_modifier_stable",
+ "files": [
+  {
+   "path": "BepInEx/patchers/00.JJSAtelier.Preloader.dll",
+   "size": 218112,
+   "sha256": "615c394eaf51d2b1960902ba02c13b24b15450407577428a5ededfdce35cd360",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "BepInEx/plugins/JJSAtelier.dll",
+   "size": 6899200,
+   "sha256": "b061506419b235cc11553b7fff440eea42b457bdb8b992cb42c4c450945d8de7",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier.exe",
+   "size": 222208,
+   "sha256": "2222ea52b9b35f472a8ca3be187601299459a878e7ab30fe8af7782b89edb3b1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Accessibility.dll",
+   "size": 21256,
+   "sha256": "94d6dc96386ad1dbafa2b846cb977f28f9a5a4706656fca2560d5ac4eaf9d7e0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/JJSAtelier.UI.deps.json",
+   "size": 40419,
+   "sha256": "91a701505c4f8cba8f0bc6345adadf859d38c5e2c69731645c84a90be5f303e7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/JJSAtelier.UI.dll",
+   "size": 4167168,
+   "sha256": "ea7aa51eed2b6cfa6adf5f2800427c08f5bd5c0efd78bf99240917d35605882d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/JJSAtelier.UI.exe",
+   "size": 367616,
+   "sha256": "2d007a0c9229e417505ffee7d4a5036a3e9985f727f853c25945c2f608b20176",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/JJSAtelier.UI.pdb",
+   "size": 1020184,
+   "sha256": "aaa854340074de87987b9abf2a3d7f32112aeecbde904f58bca9e5c5e295b1c7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/JJSAtelier.UI.runtimeconfig.json",
+   "size": 527,
+   "sha256": "c0ecf8b9d1a52c17060bad8fade57c750c33949712ad2c9b45ea2ad8f8c8f910",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/K4os.Compression.LZ4.dll",
+   "size": 70656,
+   "sha256": "e282aadc2353b864fe95cd5fb525a1a093d99a30a5bf2530b7ab831d56179816",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.CSharp.dll",
+   "size": 981256,
+   "sha256": "1216294a655485de747c175e9bc1891aa693581a75f041a4ee8a4469cc6621da",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Data.Sqlite.dll",
+   "size": 177464,
+   "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.DiaSymReader.Native.amd64.dll",
+   "size": 2195504,
+   "sha256": "315a61c47c41b8d4c815f4274bb6584c1d24b4640c7eedc354ed5b03a9a1361e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.VisualBasic.Core.dll",
+   "size": 1194248,
+   "sha256": "1737670fcff0099a1c1671fa311d15f6607cfe61b16fae6bf3c5e944949c3995",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.VisualBasic.Forms.dll",
+   "size": 248072,
+   "sha256": "e8caa9c5d18e95652492187e6540540aa52865327b5e6c5ca9d8e63277d1183f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.VisualBasic.dll",
+   "size": 19256,
+   "sha256": "aaa8e587da2680eef010a4442248baa5863a69f4b62f75eeab8d43666a200e21",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Web.WebView2.Core.dll",
+   "size": 649832,
+   "sha256": "e6c517412c245c0f0d65fc494d4f7bf883eba3cfd7023c3f66cc1fe774ec0a22",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Web.WebView2.WinForms.dll",
+   "size": 39528,
+   "sha256": "d7f597db7b483f412df4319e626971454bd784d59c5f700d23cb01f5f3539074",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Win32.Primitives.dll",
+   "size": 16136,
+   "sha256": "11de423338b231e3deef5c305ec503c21b80125e9abea7f447ef24019d14cfae",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Win32.Registry.AccessControl.dll",
+   "size": 35080,
+   "sha256": "e48f00f647f6b03c5a3d0ddcf5d550913381e14213cfe1242829852cbb3d1574",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Win32.Registry.dll",
+   "size": 117048,
+   "sha256": "31f5a1cb2046a26c7be2e3a0a18770d8445f0c9d7213ed7365a8403fcca77ab5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Win32.SystemEvents.dll",
+   "size": 117000,
+   "sha256": "a766b8de9eba2da537ee3d596d367efb92b3fdd848c33564001b4d00ba89f7d1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/Microsoft.Windows.SDK.NET.dll",
+   "size": 26086944,
+   "sha256": "2891aee0893bc66ca2d9d781f1ea84017bbb7d80700e31fb6e8c0bc48490fa09",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/SQLitePCLRaw.batteries_v2.dll",
+   "size": 5632,
+   "sha256": "1ee3c6ff4d39171690d6ff6f84b4d876ed038ca28e39bb6e74995f52d2aacf8b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/SQLitePCLRaw.core.dll",
+   "size": 51712,
+   "sha256": "b72c9dfe1479a568d6b84e249eaf949e76c757888f8056fb6ddb9c0480e0dd25",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/SQLitePCLRaw.provider.e_sqlite3.dll",
+   "size": 37376,
+   "sha256": "6d6cb90de643c6b4b15f973d1e304f7dd91e8bf053c35013e4ea095d85b53655",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/SharpCompress.dll",
+   "size": 2493440,
+   "sha256": "d48ce36bde233f4ac04bb60070925ba562b55d3c1c403755e17bdd3209dc5cf3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.AppContext.dll",
+   "size": 15632,
+   "sha256": "ce6680f8c426d4faf30d2dcd56e0303803519bdfb7b853c854ea035fde8a0e76",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Buffers.dll",
+   "size": 15624,
+   "sha256": "c5fd49c6c5b30b07f8a8c2d4b7de36974f5da3554edd07eba56e90d7a7b971d8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.CodeDom.dll",
+   "size": 477496,
+   "sha256": "4b14091b990cc7cdd263e89c3e9c4c45cb043ca2a11e3980ae9b38d4cbc4401a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Collections.Concurrent.dll",
+   "size": 203016,
+   "sha256": "2c2ebaea56462b348a598056f158627c14e5ee581062d780ab9ccdf2b6c695c9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Collections.Immutable.dll",
+   "size": 948488,
+   "sha256": "157b8930e8ca0cc931d42e79f96d2f22516e03c7e6f44967565c251bd19d83c4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Collections.NonGeneric.dll",
+   "size": 104712,
+   "sha256": "f86617cb33a02d52fb7b7102062b1f692d98067172c8e012cdfd5486b50e9496",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Collections.Specialized.dll",
+   "size": 104712,
+   "sha256": "8ab70b670a55bde26b549aeb95c767c14b79dcfaf6f075096d9c0e84a5eae904",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Collections.dll",
+   "size": 297224,
+   "sha256": "11de530ddce2c99a0be5fcefa0e040062860cd41824834f42e06761a949af957",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.Annotations.dll",
+   "size": 198960,
+   "sha256": "6e78fc4a37107158e768e4e5017972ac7600097572707e243e0a64db68baf162",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.DataAnnotations.dll",
+   "size": 17200,
+   "sha256": "cbe648bc8e2fc7deeb0b71d1bf30cd17fa36bc6fca88e8cd73d456a31fc1f91f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.EventBasedAsync.dll",
+   "size": 47368,
+   "sha256": "e35fd260fd7e549a5eff3060285ed4edfa4bb0b486722bc104a88fdc3a57a77f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.Primitives.dll",
+   "size": 80144,
+   "sha256": "85485dd7639c9449b7d90e305e66612bcd46d14bfb2c216eb6b5c1572ddec1c4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.TypeConverter.dll",
+   "size": 768304,
+   "sha256": "ad1c1c041a1ea4b59e7f5168d9061bcb67217c4d6d7f6389418cdbaaf7bd3dba",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.ComponentModel.dll",
+   "size": 31024,
+   "sha256": "e2bcbd02fdebb1d53b473d9b820b4849a6cafb7052f7bbdd4cc705cac7904bef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Configuration.ConfigurationManager.dll",
+   "size": 1046792,
+   "sha256": "8fd8551e2c9be185cc6ff88081cda4adeeddf10059701b198c996bf0a9e26310",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Configuration.dll",
+   "size": 19720,
+   "sha256": "633cf7e263cae05eaf52c9c10cf7b3e7b35b643781f81b0b2ab1ac75ca5caf53",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Console.dll",
+   "size": 170248,
+   "sha256": "3e43370848acffb6fd9589139348505d7a205fa46fbed9c86a54110e0a285243",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Core.dll",
+   "size": 23864,
+   "sha256": "1492e32a17b2596098eb824ecf35b4a8c3beee104309ec376b44f64fac26bc8c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Data.Common.dll",
+   "size": 2771208,
+   "sha256": "27afad1abcfd8ebcfa70bcf5e8442d407d1cbfcaac8fe37f7e54f8ac387778bc",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/System.Data.DataSetExtensions.dll",
+   "size": 16136,
+   "sha256": "78c2cb1d66ea4dafa74199c0ba8429877a6689abf0bcc8a94feb36c578008c4d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Data.dll",
+   "size": 25904,
+   "sha256": "f64d310f25e68254dd6d1a91f80feeac78d967857712a9a536146bf2a3fa6179",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Design.dll",
+   "size": 23864,
+   "sha256": "d427b80aba298a7e2026438267394dc70f70f5134c46b77d96b7d940ab7f0172",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.Contracts.dll",
+   "size": 16648,
+   "sha256": "a21a82f1af74383b7bf72facbfac474625bdef3da58c02cff531299b5aae6650",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.Debug.dll",
+   "size": 16136,
+   "sha256": "67c47156faaf5c3d05cc58dc0746c7ce6d752acd4e984d18d95f4d17a8413142",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.DiagnosticSource.dll",
+   "size": 502024,
+   "sha256": "44d30feb5d82c38553d63ce8b7890f0433483d17017f311de04131d68d4ff8d6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.EventLog.Messages.dll",
+   "size": 801032,
+   "sha256": "e0acaa275f33f652057c418f3f434f24b65321ecadcc220ffce58f65e2bf47f8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.EventLog.dll",
+   "size": 366856,
+   "sha256": "30c6365a74ba0d4007dfe6f97e0556e03b99e709ec051679fb6689ff85e09e87",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.FileVersionInfo.dll",
+   "size": 47376,
+   "sha256": "a9c6f786d783a0a8ddd8ba95a35afd88b2d4daf8867f32805e348549575c8574",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.PerformanceCounter.dll",
+   "size": 301328,
+   "sha256": "789a4fcc2b45beeb929bcc95b7e08fceb2f9da2fecad8ca2a12c4dcc9bb9c15e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.Process.dll",
+   "size": 329992,
+   "sha256": "786e7825067b48fd2cb9e10b1c971f547a0e83814a1a9b7951b8b64ca1e0b808",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.StackTrace.dll",
+   "size": 43312,
+   "sha256": "17fa4be3871f8ed533547e735941195ec7a5511e7ffee946a1d221bc08055dae",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.TextWriterTraceListener.dll",
+   "size": 67848,
+   "sha256": "eac81982e43947419ed7547eb86c27020c1faab60904c7dcdd15b5caecf2e4cc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.Tools.dll",
+   "size": 15664,
+   "sha256": "f662787dfd4770572b07b47456861f2bbe11389fd23f57d2c60c6e82c513c8ef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.TraceSource.dll",
+   "size": 141576,
+   "sha256": "afa1a327cdac6fe57f80e9a4fd3639c2a02713f252a8bf74f2001da5ccbf6c94",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Diagnostics.Tracing.dll",
+   "size": 16648,
+   "sha256": "cefaec1cb1859c56a9283e22131125f8f80419847e3d44d81c12ebdc29e1ab4e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.DirectoryServices.dll",
+   "size": 1022224,
+   "sha256": "b10c12e963c2b7a467531098a16dd7c6259305285dacb86c48363155e547b6fd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Drawing.Common.dll",
+   "size": 923920,
+   "sha256": "affb145b0c5fd85890437e9ee6bedd59c4cf43ba94939a6cee9466099ef71bcc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Drawing.Design.dll",
+   "size": 16176,
+   "sha256": "7a72e762130658109366c81c81beaf585b975ce90615e6cc98caf7109aa596c4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Drawing.Primitives.dll",
+   "size": 133432,
+   "sha256": "901590c8843e3f1687484064856069da2b817644b59d49071207479cac31d008",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Drawing.dll",
+   "size": 21264,
+   "sha256": "9e0f28238766c43f129104d6fbb8633b4e333f9b6b4d8acd8227164a0614c81c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Dynamic.Runtime.dll",
+   "size": 16648,
+   "sha256": "67c7a1f6874a948aee4f6879793e5f134309f268a99c8e58819b715e5f574b89",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Formats.Asn1.dll",
+   "size": 239880,
+   "sha256": "0187cc0406f9dd21cc2c65266f7d997b077015b0460419dd098b87aca12919f6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Formats.Nrbf.dll",
+   "size": 137520,
+   "sha256": "5b206a26d22aed5b8719fdbd0246a6dddaac245ad3b1af5a1af15fd47c58e323",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Formats.Tar.dll",
+   "size": 268592,
+   "sha256": "03ea8e585a168c7c72d173c2d3a516264783c966e5994b5cb4f5976b45878c4b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Globalization.Calendars.dll",
+   "size": 16176,
+   "sha256": "127810ad24d10baa543903cabda821b7f934b6dda4bbb2dc46cb948e00130b84",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Globalization.Extensions.dll",
+   "size": 15624,
+   "sha256": "9ca281dcf2234807fc0302429ff19ad30fe94dce5a4d589effa093e01173cf56",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Globalization.dll",
+   "size": 16136,
+   "sha256": "8d8b45c7e12310ffdd4e5c9159051721e1814b3dc88e3841a6c31c181b4458b5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Compression.Brotli.dll",
+   "size": 84232,
+   "sha256": "1f49fe49559809ab37eddfe64ffe3deb13e85a7bd42a849f963758b5047bd9d8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Compression.FileSystem.dll",
+   "size": 15624,
+   "sha256": "64f6f7335253cc9ab6c5a961575ec988bd4b54b9235acda97cb4853076a53be6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Compression.Native.dll",
+   "size": 938248,
+   "sha256": "0875eac9ca794560deed6c3fa93aeba8f4db1c40800cc17efbad830a2ce63b8b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Compression.ZipFile.dll",
+   "size": 100616,
+   "sha256": "75fbd96b17692d790f7dde3af1c2992f6e00830505b467de2698c808f3358f50",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Compression.dll",
+   "size": 420104,
+   "sha256": "f2c3e5790d0757f4a6b53fa3ea800093cc9672088e9ee63cf4a340b05f6d3029",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.FileSystem.AccessControl.dll",
+   "size": 104712,
+   "sha256": "b4d72ace86788e28d08f72fdd4fcf442f320906a1801177f3528b2eff93813ae",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.FileSystem.DriveInfo.dll",
+   "size": 55568,
+   "sha256": "d65cc64e18463cc2c76f3b1255eab2f04a1251b4d530f6f3d62aa0b4cca57602",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.FileSystem.Primitives.dll",
+   "size": 15632,
+   "sha256": "2428d1c27f8b5513ef51a318f312a35880fb1c8c765e811dce0316bdda32a355",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.FileSystem.Watcher.dll",
+   "size": 88328,
+   "sha256": "305adf0bdfd8599ef6448ce8fe3ec5da39edd7f3f41c266f5834487ad955d9e2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.FileSystem.dll",
+   "size": 16136,
+   "sha256": "a469caa71ceab26dabc7beafb86badf0780c84927f0880516323435dff357998",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.IsolatedStorage.dll",
+   "size": 88376,
+   "sha256": "1ab92ac777fa9cb4d73117822ef0c8c743354d7594762998120f97fc91138129",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.MemoryMappedFiles.dll",
+   "size": 84232,
+   "sha256": "d4bfcdb355a1d3912d1cf1520f2271bba39b92062d8cd30916ad6ec74308e030",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Packaging.dll",
+   "size": 321840,
+   "sha256": "745f0524409c555325738b6fffcbe8edf862dc13fadddc65b12d101b73514b96",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Pipelines.dll",
+   "size": 190728,
+   "sha256": "d01350d579b2b4bcbde583d80849f98e0bd73bb68108121fa00c18b117181106",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Pipes.AccessControl.dll",
+   "size": 16176,
+   "sha256": "b885108e3f4b229860ce87e87add32418b6df08808e7a51cdb03f68e468ead00",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.Pipes.dll",
+   "size": 166160,
+   "sha256": "436729bb97e389f9ed1371a3b085cb3362b557c0e625f79fe7f13fc86333904c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.UnmanagedMemoryStream.dll",
+   "size": 16136,
+   "sha256": "c1e8ee1588f0f9011c0bb3fc6c8b781457f20d82da1060c70c9886c995bdc50e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.IO.dll",
+   "size": 16136,
+   "sha256": "86c8f28afd8f46e401c329f10d534245ae318fd529fc35b074e925ad60ed4f70",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Linq.AsyncEnumerable.dll",
+   "size": 1292560,
+   "sha256": "e654250c4ca49ce0c86f2e8d9d94c642fb099a5d1e4d303fd38537a36428367f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Linq.Expressions.dll",
+   "size": 3639560,
+   "sha256": "9eac5e99d19e6ce344e1885150e743afb2a734947d2a17333b2552a3bf9137ab",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Linq.Parallel.dll",
+   "size": 776464,
+   "sha256": "afbe319e7be32f5e8993e8b59239ea27f070ecc34c12e4a721f9b25ccdc61226",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Linq.Queryable.dll",
+   "size": 182584,
+   "sha256": "e8ec42391d457691787d0785a6251812c0cba2c4491f0fff23eddcaaace1ec57",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Linq.dll",
+   "size": 698640,
+   "sha256": "5e36874e08bb3579aba965097ac9d3b2462ac5d631e8b095ead53289b10074e8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Memory.dll",
+   "size": 162096,
+   "sha256": "a8e1263bfb450d029562302f3784fd91106d8c67f28008a5104faf91503bba3e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Http.Json.dll",
+   "size": 129288,
+   "sha256": "b87e300bcb363c6f1055cea3c076d9e9a71d067a05f4e9b6bf183574f042f962",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Http.dll",
+   "size": 1747208,
+   "sha256": "d19df85033d5a0d390432f0a7c9158bec97a5b7ce1cdc62b4f42dea81eab9911",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Net.HttpListener.dll",
+   "size": 534792,
+   "sha256": "6bb2f3d2165b166a859992e3d400053982e006894440de6634519efc147acbe2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Mail.dll",
+   "size": 481592,
+   "sha256": "0c38342886a74655182b83a11a7414d5581405697fdb61794de58c5a719a6fa6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.NameResolution.dll",
+   "size": 125200,
+   "sha256": "1195e6cb29f96ca9d6bfcaad1c8f5c5943c7431caa0e19152931a49255a313a5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.NetworkInformation.dll",
+   "size": 157960,
+   "sha256": "8a0e7156004e255b7f94d397bfb3f646c3fd0f8c3a286d3f7005ef49da453750",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Ping.dll",
+   "size": 92424,
+   "sha256": "e1ec6e414c454a537f5d38a630dd7b1880a9e2f6430bba3ef8153b54c0c30f1b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Primitives.dll",
+   "size": 211248,
+   "sha256": "92639fa57d6ea7bbcbd47f5d108a615cafc75929f5dddda25ceae33db60e959c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Quic.dll",
+   "size": 358664,
+   "sha256": "5cc5c44c0d158575bae152e84be12c7c234baeae8165d96a50aa1c0c40a8c999",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Requests.dll",
+   "size": 375048,
+   "sha256": "7277099c9780debcd6c64e227db064245768833918ecbc5b9a816e1b78ac2b17",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Security.dll",
+   "size": 665872,
+   "sha256": "0550c9d893ce86033569514d04f54eb6cb17974a2e201d091208158f57c0dc73",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Net.ServerSentEvents.dll",
+   "size": 84240,
+   "sha256": "a1d739af64446b38426c9fbcf906f322806ba00daf9e2202ae6f5d49e8250b5d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.ServicePoint.dll",
+   "size": 15624,
+   "sha256": "0ee26316320eb7e653519ed8ab9ed3130943de238ea64a4c54ae97c7bddf06dd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.Sockets.dll",
+   "size": 530696,
+   "sha256": "e819f4accc4db69beea71884e843149b6d2a27b6404a45523ba71183e259c719",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Net.WebClient.dll",
+   "size": 166152,
+   "sha256": "2345c292d96ae776812dc8865148efcf57b45d280097767417fa39695fc11a4b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.WebHeaderCollection.dll",
+   "size": 63792,
+   "sha256": "c58d991a3b583a446ba25ab8d4d4c6995ac304b36719fb09e9c4d3cf9f9595eb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.WebProxy.dll",
+   "size": 43320,
+   "sha256": "a9e363980946bd7e7cc4e9fa482f51ad2c1551a3247e7ab20a40a98dcd7b9bb3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.WebSockets.Client.dll",
+   "size": 104712,
+   "sha256": "d76b4a799fddf2a1928adadef630941fb3ea8ccc1a24fbd3587e420aeeef8504",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.WebSockets.dll",
+   "size": 243976,
+   "sha256": "49fd3979a27fb9b2d1775b7d3c64ebeaf11c23fa42fd0bfd3c48d8f5e1f753e8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Net.dll",
+   "size": 17712,
+   "sha256": "0bcc1a6b5b6ef78fc077f9c9cba323e3918655c1c5611b9329dade6d58749700",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Numerics.Vectors.dll",
+   "size": 16136,
+   "sha256": "6e1d77ccc29569523b7d89a32b8f8a077fec1a253b5eb11d8704c77e40b3bf6b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Numerics.dll",
+   "size": 15624,
+   "sha256": "e0b64fad960ef94c2b0e1e3cd7cb349337d5f338cdcdf84528af53dd74f2bef9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ObjectModel.dll",
+   "size": 80184,
+   "sha256": "a1249f4f3e07833ae08ee9094b0870d17f3506836fbebc5ff72c730ba963a19b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Private.CoreLib.dll",
+   "size": 16013576,
+   "sha256": "bb9a91b896447b666487d7c6538d0e1a79dbed3604ed913315a59a7c0ec6e7c6",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/System.Private.DataContractSerialization.dll",
+   "size": 2062648,
+   "sha256": "273582508431f527eaecd7c15dd47d6656c27998bb0e2207678d3031ac161fa9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Private.Uri.dll",
+   "size": 256264,
+   "sha256": "d6ebdbc74e8f4df527fec1ce188822adba990a7c2e11020c89c415c80b61a34a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Private.Windows.Core.dll",
+   "size": 1906952,
+   "sha256": "ee1e19fbf385fbe71bb1775bde38f263f57505b6c21011be8a30c0371b8d07e3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Private.Windows.GdiPlus.dll",
+   "size": 428296,
+   "sha256": "d2decdace719c3125fdfe9bb30ab17ba64cf3e56de9ded2a60900dc28bf7a544",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Private.Xml.Linq.dll",
+   "size": 391432,
+   "sha256": "c028f975e4c4487a6266efe93106b17ed0e1020a1ef802efb2c971a7cabb2ad1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Private.Xml.dll",
+   "size": 7788808,
+   "sha256": "9380bd61bfb15a0066cbf5c10f9a50729c8020d72c84a8eb37fb0074c582b392",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.DispatchProxy.dll",
+   "size": 76040,
+   "sha256": "be4f2ccc9618986ab93e3d36bdfeaef97f5680532b21530706740ed3316d2745",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Emit.ILGeneration.dll",
+   "size": 16136,
+   "sha256": "350ee31f24138ccc8d4d9c0a81657737094e7809fb14ba84e3beec453590ee3f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Emit.Lightweight.dll",
+   "size": 16136,
+   "sha256": "4660887f7581d2b6086c5de1957d935100f3e5c43ff9bae4cc0a2ad1fc810af0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Emit.dll",
+   "size": 309560,
+   "sha256": "919f6d308b547e49733c97f58920bd8a2424900ffd4407ea65220236084b5433",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Extensions.dll",
+   "size": 15672,
+   "sha256": "c2fa29380bfd9f79f1448a098e11061951bd20fb71e2d2acfa8c9abef6c07e94",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Metadata.dll",
+   "size": 1145144,
+   "sha256": "a54aee93d721406412b227bc9c99d3537b1a7e26f87b40a5b5324ccd6723eca0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.Primitives.dll",
+   "size": 16176,
+   "sha256": "ed0fffe7dfe849150866dbe84f0750ef7607e771accecdd11e1f603dda0ce2e3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.TypeExtensions.dll",
+   "size": 43312,
+   "sha256": "51980a05d0d08516b409b937e09c4c35ee81f0b2c2e2e58fed8cf21f32874650",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Reflection.dll",
+   "size": 16648,
+   "sha256": "7200a865a15397c510d0befbc56a8cb1470a4909d8b6ff3fe5369b0f15455094",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Resources.Extensions.dll",
+   "size": 194832,
+   "sha256": "6a077f6eaf7a8ffe8b51af6dec42fdbb0f6606d3ca95a7c26f704454965ee0bf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Resources.Reader.dll",
+   "size": 15624,
+   "sha256": "a2d4266f4c92d14ab3108e75acbe174fdf14a92157ffaf4b8bedd66ce257cfc9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Resources.ResourceManager.dll",
+   "size": 16184,
+   "sha256": "fe3395fc58df26ba95e63ae751e973efc6e1b45016107fb4e43b9039e5f6e2d3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Resources.Writer.dll",
+   "size": 51464,
+   "sha256": "9968cdf16886bbb245ac91e9e9f62780dad7cc4a94278c9c4a97bc617b5a2e46",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.CompilerServices.Unsafe.dll",
+   "size": 15624,
+   "sha256": "01e005456e184302e2abed7a82ad438804e9fd66230cf8d558dac28d6963ca2b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.CompilerServices.VisualC.dll",
+   "size": 30984,
+   "sha256": "ac84d83968ad7bfa8dd01fbbcb084239a2f7011cd8f355aa64f2819ed4f35473",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Extensions.dll",
+   "size": 18184,
+   "sha256": "90cb058739ffe22ab509f4a6fcd1ac9a2a8482d95b664274387e4a5fda129025",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Handles.dll",
+   "size": 16136,
+   "sha256": "f2c39a6c50b0e7164a908e581f014eef12adc666de4b6dbd825305d236d978f9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.InteropServices.JavaScript.dll",
+   "size": 51472,
+   "sha256": "4c27a35139c5551dd832be8cf7f7a491e99507a7dc7ccc374d2d84b4de0c8226",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.InteropServices.RuntimeInformation.dll",
+   "size": 15624,
+   "sha256": "5e5cd672d7fccebc611f667255f41a9dc96072ecd7e15a7e75d8c73d03b89bed",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.InteropServices.dll",
+   "size": 112952,
+   "sha256": "500ba5ed075420e8d6857bf38c79708a062f855d1ce87d505b3f1df9357806c6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Intrinsics.dll",
+   "size": 17672,
+   "sha256": "4dfe18fc8e27047c217af162637e2d838940372e77ea41fbf96e190fbf5c8c49",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Loader.dll",
+   "size": 16136,
+   "sha256": "ce55718ba48bb4e795eba89d421942b3ed79728ab0e23643305063cebc1f997c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Numerics.dll",
+   "size": 354568,
+   "sha256": "774062c99509e4f9e19f66ae52bb4108167fdde62e8e429ebb154ec20490e91c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Serialization.Formatters.dll",
+   "size": 125192,
+   "sha256": "fa9db442ecc83348b7b4e2d0fcf38e5ebb563fbff3cb3722474b2842dcd8f24b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Serialization.Json.dll",
+   "size": 16136,
+   "sha256": "4fb5a8e35deb731f8084d6af5d740fbdd09934ea6277bb68137be845b17eb05b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Serialization.Primitives.dll",
+   "size": 39224,
+   "sha256": "b074fc4c44b9b28cabdbbc048bb916d57c13bee2300a148e54bc209ab1dbddfb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Serialization.Xml.dll",
+   "size": 17160,
+   "sha256": "fac309e540fad67c93dfbe0a8cd7a60179118712e338aef8a4b93ded7594633c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.Serialization.dll",
+   "size": 17672,
+   "sha256": "69a3b1ca73e92eb7667e37caf7308f4ec7e058a9cf1734ed59d2d12cbafdd127",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Runtime.dll",
+   "size": 45368,
+   "sha256": "cc186c0b3b8f9ac63d80070584e01035c787833993b0c0bb4eb0be94cd871725",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.AccessControl.dll",
+   "size": 227592,
+   "sha256": "00935fdcfe40bd40cc3b87e78f1b73a841aee85d94e5a9e76bfe842481d3d030",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Claims.dll",
+   "size": 100664,
+   "sha256": "a57dc1dfd3d2cb774e517e826c05d3e81098d09cee868de4104cf6f1a8a7c4c5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Algorithms.dll",
+   "size": 17680,
+   "sha256": "5e6f143876c7caf8fe3763301c9f3ce97a2bdc00f10bb713b26a21704da146e2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Cng.dll",
+   "size": 16648,
+   "sha256": "9b495de22e989e1b62a909b30a065d6ad45c96e6bb13d2f92be4e435d4262b76",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Csp.dll",
+   "size": 16696,
+   "sha256": "7572cf5ea1bd7b1052deda0ff8688b5603aeaed011f561a2d4b55a145e1301bf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Encoding.dll",
+   "size": 16136,
+   "sha256": "905ec1b237ebeb3d2d55a38c8161a0648a169873f218f1e90093ae553aa6b476",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.OpenSsl.dll",
+   "size": 16144,
+   "sha256": "642c46b067e36a52ce3a940fae00b7be00742348828463b35cb2b059381ecd17",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Pkcs.dll",
+   "size": 768272,
+   "sha256": "9ebfdb63f2f1c8fcb3a3b3c7b25589da8fc0d5535b6a7c0540309c9c855aae9c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Primitives.dll",
+   "size": 16176,
+   "sha256": "950225eceb44c3eacb83eb127966e9db89dd449c8e2617024a8a0e52567e50c3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.ProtectedData.dll",
+   "size": 59656,
+   "sha256": "fd1188040f04a670df1f7bfbd904c13e83ead53c46d3c83d17d215ecadaeac56",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.X509Certificates.dll",
+   "size": 17160,
+   "sha256": "78176db6faa6daed742ad64e7d23f01b4704b34669167f3f4dff672a77543c33",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.Xml.dll",
+   "size": 448776,
+   "sha256": "1952e574c2dfbbf3f1af4c039436cc30412e6a5cb90c8b241a7ea9308e22b122",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Cryptography.dll",
+   "size": 2550032,
+   "sha256": "b11f291573c6dbd6b3d1cadcd0e7a4f7eced94ff009e4061981d91f1315f721a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Permissions.dll",
+   "size": 190736,
+   "sha256": "2d268e0d1bfcdd671006681e79494abcf10c9282e646917f4bf7cfba45d7ce66",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Principal.Windows.dll",
+   "size": 178480,
+   "sha256": "972a50bb0fb2569e1b77c20465ce8783fc53dba9c2132a33a749ef72977a4c23",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.Principal.dll",
+   "size": 15664,
+   "sha256": "2062cb052e3b129de61269679b3f6009067d6bd2ba36abfa112d11871f68d0ed",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.SecureString.dll",
+   "size": 16184,
+   "sha256": "8592f385033e5957f5557cff208cb012746f98f81b7b618cc73f2707ccc1fc0f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Security.dll",
+   "size": 18744,
+   "sha256": "e4b159f946cd8a24f150e644b4a252d2283854e6803fbdf792deef1eedf43869",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ServiceModel.Web.dll",
+   "size": 17160,
+   "sha256": "d981d76cfc8be110b817c65f5eaf3d1ae7bbcb991f22a8a4908ef3729cfe6569",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ServiceProcess.dll",
+   "size": 16184,
+   "sha256": "b1f211075bd6f647a933e93767ccac1dd983f84cd7bb783863818b62dada7ecb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Text.Encoding.CodePages.dll",
+   "size": 862520,
+   "sha256": "57dcae9c3eb520a76d7e776fdca8485e0c3a0d5c694cfc9deebeccda271c26be",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Text.Encoding.Extensions.dll",
+   "size": 16136,
+   "sha256": "e3f16402a12ace1a58fdb8ff2a622312d181c0e9ceb947c13079072641544324",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Text.Encoding.dll",
+   "size": 16136,
+   "sha256": "e61784fabfefaefbe965eef809ee24608c57b003af7bbd2a6a4a7b7498196acd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Text.Encodings.Web.dll",
+   "size": 125192,
+   "sha256": "7e3b262f5c49801817159d8a0d3bd1d442492638cb21e06860d70772d9ed4e44",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Text.Json.dll",
+   "size": 1890616,
+   "sha256": "03bdedbcd34f950789e5d1a45025c0a548b9c908c4dbc4b1818258583288ab07",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Text.RegularExpressions.dll",
+   "size": 1034544,
+   "sha256": "7f02ebfcea58353fc8198e556d6cd98cec4546702146aa2dd5d026eb4164604e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.AccessControl.dll",
+   "size": 76088,
+   "sha256": "97ea0375860e6cc9caeacdd529e3d57073ceb1f02480c4f300744ebe9a573ddf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Channels.dll",
+   "size": 157960,
+   "sha256": "71515172b8087382eb311e75dd6dc9c48d4f0314fa6b5c0a8a7408ddd38c8b14",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Overlapped.dll",
+   "size": 16176,
+   "sha256": "8ae5a11d7e9f817de475e7cb7395fe1c9dc54331b928ebdd54080c24416c36e2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Tasks.Dataflow.dll",
+   "size": 473360,
+   "sha256": "df40e2b453afd99421feefa494e4a31d81d5cb45597f3fbeddab699e7b149d2e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Tasks.Extensions.dll",
+   "size": 16136,
+   "sha256": "cebb24b2937ed931c9cbce38cd67967c950c2f810bc2d4be7ffcc849a4f47485",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Tasks.Parallel.dll",
+   "size": 133384,
+   "sha256": "065e456a0021f522c2e49149f5d58573bf01b6fc3f3c8bb477ebba53317128c7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Tasks.dll",
+   "size": 17168,
+   "sha256": "b327cbaa317092db3d1c0c4471a7d070bc5ff9bfad1ee23667dcd0d4a08479b6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Thread.dll",
+   "size": 16136,
+   "sha256": "d6bec5a332a2613def0b9d19ded9f6719f6626f4df9ff831283a85fc3d48aab6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.ThreadPool.dll",
+   "size": 16136,
+   "sha256": "0d648780e9e3306fe0abb498dcf6c32af97a8884ae628f1b9f4c8e8f5dda1e9a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.Timer.dll",
+   "size": 15632,
+   "sha256": "03d13fb126f20a364b84297b6c73d25671cca39a761db58688a50136792b2dc0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Threading.dll",
+   "size": 84232,
+   "sha256": "7175ac06b5908412692d2c2e124cb79f58aaee61ade19bb81118d14a92bb7694",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Transactions.Local.dll",
+   "size": 641328,
+   "sha256": "01eab2d51a9a651808d002c31d1d9564a4094bb09cbe5f58085ecb7d47232462",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Transactions.dll",
+   "size": 17160,
+   "sha256": "40b23da0a35c918c0da534452275441ab5609e826d87e669b59de7432a56214f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.ValueTuple.dll",
+   "size": 16136,
+   "sha256": "da2ad4c7c25f925c574b5a22a5b563b182f2a0b4e3158880127daaf34d259391",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Web.HttpUtility.dll",
+   "size": 63752,
+   "sha256": "117dfe2a7904a19544c6c53043b6cb1aee8173eee8891819c7face7ab56b01a3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Web.dll",
+   "size": 15632,
+   "sha256": "7cc51af426e403d999bdd17d6cfe2df61077697d1ae6a2d6ede88a8c657f1cff",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Windows.Extensions.dll",
+   "size": 121144,
+   "sha256": "67a7d6dd5ebc4ee479373670b1fe95ba2a6de75b712837d24c6af47a0850f810",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Windows.Forms.Design.Editors.dll",
+   "size": 16648,
+   "sha256": "1a5b69181c46df5415da9fb4865dd3473e7ee26682710106f659bddbf8257127",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Windows.Forms.Design.dll",
+   "size": 6093064,
+   "sha256": "5d9744e08ba9b124b7de027a1e4d2c58bcf54cab29afe239e001ac92a37401e3",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/System.Windows.Forms.Primitives.dll",
+   "size": 3623216,
+   "sha256": "ec2fd9ed0f8c5126a4d7888a9e685581f8bcca3b06a1308063cb1e487b07d34c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/System.Windows.Forms.dll",
+   "size": 13715760,
+   "sha256": "705abce3a4a367f9f394374d71d9a57dbd346963a1e01d2c2f97ac0fa77b93bc",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/System.Windows.dll",
+   "size": 16136,
+   "sha256": "6f0cf8721f31a497d14bf71cba65102ae42046ef4fad48e02bea12a1c5c11044",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.Linq.dll",
+   "size": 16136,
+   "sha256": "5047d733af46e3bb072a349a00548832b77a4377676ef83a50e2af9ecae7623b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.ReaderWriter.dll",
+   "size": 22280,
+   "sha256": "43bc374d683dee2a05d99d8d98e5b3287aec1a72e2b4a0a9a50dba3224273dd3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.Serialization.dll",
+   "size": 16648,
+   "sha256": "d42a4c387092fe2acaf9ebfd06b003b28b36f05dbdf660cf06bc75f9e0cf2c19",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.XDocument.dll",
+   "size": 16136,
+   "sha256": "412f5f408752c1933d9949df05451800b53d991f35c259bc5794f7ba1e13e472",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.XPath.XDocument.dll",
+   "size": 31032,
+   "sha256": "03b5e91ab788492bb1ecaa31fe8f0b6f80d7234008189d993cf75e64ba5c17d6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.XPath.dll",
+   "size": 16136,
+   "sha256": "c4b89cc56c191a655c3d9680c82b37a74cd0f51473fd8faeda9009b703586c05",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.XmlDocument.dll",
+   "size": 16136,
+   "sha256": "21894f464c6a4b05e92f0493da5dfbe5d16bbe6e24592e8b5c6f663b88680625",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.XmlSerializer.dll",
+   "size": 18232,
+   "sha256": "92b383612a32c7958f6f4653fcf6cf5f1a84b54aa6296feb80dc27f0b58797b2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.Xml.dll",
+   "size": 23816,
+   "sha256": "dbffe2d21148e35f9a2f588c2c35288771030148b75c83cbf1ecc2beefbec6f5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/System.dll",
+   "size": 50960,
+   "sha256": "39e2bbc12e0216f0974b144406ef7909e3855a725136d8929bdbc5651a724b2c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/THIRD-PARTY-NOTICES.txt",
+   "size": 229593,
+   "sha256": "433faefc06bf6f8f4fe4bef5703a14d836d3eb2d4db326dc4505474d2e671564",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/WebView2Loader.dll",
+   "size": 159848,
+   "sha256": "2f965e10aed3b356a408978a0e6d74eb86e3e722dd008fa9ad39f68884479e85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/WinRT.Runtime.dll",
+   "size": 528944,
+   "sha256": "bcf3a14e8712a90837fc5c0d8c8a24696af2bd7f74e9767597ec81ededfb23db",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/WindowsBase.dll",
+   "size": 16648,
+   "sha256": "2d078879ef7d948d5d251a954e23a8604e943898f6502afebe0718df97d95974",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/ZstdSharp.dll",
+   "size": 397312,
+   "sha256": "177f541b9bba3cfe89d3fe9565ea9f78285ef8499d689dcfd5de0018b6fa43e5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/JJSAtelier_app_icon.ico",
+   "size": 204850,
+   "sha256": "20044981f5413c68872ed3c827b300be9cf9f5dce5627da6d249786b975d6611",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/JJSAtelier_app_icon.png",
+   "size": 2167475,
+   "sha256": "999ce6baec5bcf6b37f6bfe93ba397363a9bf6f894a11c6dda4867f53b05f145",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/assets/JJSAtelier_game_shortcut_icon.png",
+   "size": 89614,
+   "sha256": "c91a6ef744c43d5399bc3abecd7315d4ce6b771497154fc711561a757f58e35a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/character-shadow/jjs_character_display",
+   "size": 88772,
+   "sha256": "73e16d75ee56bad7c73858f85fd0d6f844574908bc94ba6a8bf2e2e4cafea3c9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/character-shadow/jjs_character_shadow",
+   "size": 27749,
+   "sha256": "1ccc775688e209a4e178ca7752a15a523b262df1581749e7039dbbb9c720559c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/game-check/catalog-com3d25.json",
+   "size": 183494,
+   "sha256": "884004649af9c04b654cd5f597ca2ee11d673bb9db7ca31d954c483fe3b07779",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/game-check/catalog.json",
+   "size": 213711,
+   "sha256": "e836904669d3f82baa171bb81ed0a2f7ae8a06a108ea6e8166066f2125f90727",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/screen-effects/jjs_screen_effects",
+   "size": 78121,
+   "sha256": "67e27aa6caa90941b74807a540535d7d5473f8d86a7ac57724df2f3fbcaccf98",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/assets/yotogi/hand-poses.tsv",
+   "size": 143714,
+   "sha256": "4a13c6ed5a16b05839ab1b3f312adbf9d90ecb41ad509f500400fbdbd59bff34",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/clretwrc.dll",
+   "size": 318216,
+   "sha256": "f78f188261eeab85c705fd4cf6bd9916b27c9efa7f48d56d04ddf44b0b882518",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/clrgc.dll",
+   "size": 673040,
+   "sha256": "57aa82c35320ce7bcebce1571df596241d36b71fd312df2b2906d34fe3df2eef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/clrgcexp.dll",
+   "size": 709432,
+   "sha256": "af49af5347b1d69248b7315afc80894dae5f0b59ce9dc2eeeeb4f5b9d94f10d7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/clrjit.dll",
+   "size": 2091272,
+   "sha256": "5b61a424e0e3aab28bedc506564ba28be05783f9921a16aaac6ce5dbb3e1b72e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/coreclr.dll",
+   "size": 4608784,
+   "sha256": "dcb8a78e286fe3796aa037d5243be63c3e9370e1a8d964d1789938a44f9fbc2e",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/createdump.exe",
+   "size": 71992,
+   "sha256": "5d438d5eaccef364981fa5a633d0f4f2cc060bf3560485706740ee7295f51b60",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/e_sqlite3.dll",
+   "size": 1972224,
+   "sha256": "6ad8e149f8ce3ed3716402b4b3a2268ebbdc7b64391b5fafed747e03bb1b9418",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/hostfxr.dll",
+   "size": 380168,
+   "sha256": "8b34afc8dea90a2bb8d9668fe8800e27d1ff40029b2eeecae77d5bb19b937e40",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/hostpolicy.dll",
+   "size": 379144,
+   "sha256": "62817f2c82559f572bd5905b330431deba43169191a9ea03fb9f9d884e874655",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/mscordaccore.dll",
+   "size": 1352024,
+   "sha256": "1319ec27d52a224b1eb79746995e14467b0188380faa98e7aca75225c2554c27",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/mscordaccore_amd64_amd64_10.0.726.21808.dll",
+   "size": 1352024,
+   "sha256": "1319ec27d52a224b1eb79746995e14467b0188380faa98e7aca75225c2554c27",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/mscordbi.dll",
+   "size": 1235800,
+   "sha256": "24b15982d2f868c7964af6c9a56699644ebfaa5742d43a770716eb9224b18a85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/mscorlib.dll",
+   "size": 60168,
+   "sha256": "0669a7898f0c4a6869a1eb44032896d8f1b0755db02581cd15d46b408f23a591",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/mscorrc.dll",
+   "size": 134456,
+   "sha256": "a208568ec94c363222e3e32cd642a0f96cfe8fcf9f75db3ecb12abec78053677",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/msquic.dll",
+   "size": 524320,
+   "sha256": "bb89d7a5dfe8f5e794929bf48bbe2e29b35ed7b7246fabb9e74f486abc1afeeb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/native/JJSAtelier.FastBoot.dll",
+   "size": 518656,
+   "sha256": "9d8dfa653ab89d18e22688ecefe6c592871afe4d751b644bb2608e2bae65cb7c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/netstandard.dll",
+   "size": 101128,
+   "sha256": "9f64ad816fe6ba25b271d52aa2055131988dddedb8afacad0716ac01334cbcea",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/runtime/character-physics/Bullet-LICENSE.txt",
+   "size": 1022,
+   "sha256": "885cd516a8420acb7c3e0b1a7119913b686495001ae564e3229740460e8cff59",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/runtime/character-physics/JJSAtelier.CharacterPhysics.dll",
+   "size": 1773568,
+   "sha256": "65d37b75f4d7563cfce495e4dec99ca92c09b13e3fc4c2388249a738920b1dc6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/runtime/cloth2/JJS.MagicaCloth2.Runtime.dll",
+   "size": 460288,
+   "sha256": "05f9893514174ceb3c80d91f2d9647271cceb0ca8e3e5cd9f724781e15058aa7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/runtime/cloth2/JJS.MagicaCloth2.win-x64.dll",
+   "size": 700416,
+   "sha256": "e521ff265b24f5e2aa4b6783b07bf7f556735ef1c930859a852aa7c6eef8927c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/runtime/cloth2/JJSAtelier.Cloth2.dll",
+   "size": 214016,
+   "sha256": "b083e0df8e6020b568833f9a8112e7aef811a1bbff36345a24bd61c21feac11e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/runtimes/win-x64/native/WebView2Loader.dll",
+   "size": 159848,
+   "sha256": "2f965e10aed3b356a408978a0e6d74eb86e3e722dd008fa9ad39f68884479e85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/themes-default/daniya-peach.json",
+   "size": 758,
+   "sha256": "a19904677e977b2a784b325e4b4448ffae4d4d77707fa7666d89ed107704f4b9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/themes-default/dark.json",
+   "size": 745,
+   "sha256": "78ef143257b50f81883fc94cc9a28bd5918e5086fadbfb46d0bae35fe2fd1033",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/JJSAtelier_app_icon.png",
+   "size": 2167475,
+   "sha256": "999ce6baec5bcf6b37f6bfe93ba397363a9bf6f894a11c6dda4867f53b05f145",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrc-0QBeoBV1.js",
+   "size": 61140,
+   "sha256": "7fc98b4d7bc0598dba6b17659e454c0dd2eb5d6c43e126207d6af0cf048ad15b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrc-gSPRaauO.css",
+   "size": 33225,
+   "sha256": "06326401ed26e7ff51de3164b399b1dde8cf0eaa734afb502a6e7c4be2f0312d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrcMisc-BRQwmjTr.js",
+   "size": 7770,
+   "sha256": "b8d55d3b2a41bd0f5b07b9bf3137b6c9cb55c51722d574629dd77101cb8fd97b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrcModifier-BgzZEc4D.css",
+   "size": 14167,
+   "sha256": "876ef214afe3b6df659ec790f569ccca54bd5f58afce3caaf0de407ebb300f98",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrcModifier-DJSsGhEL.js",
+   "size": 82944,
+   "sha256": "35c1801908a8492cee11d2a6591ff9ecff29af3b5c99f7502479cc7565749091",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrcSkin-BMIOvMq0.js",
+   "size": 332144,
+   "sha256": "3af02b4fa7873ee22b1c78ea967bcfbf577f2bdf7907d81631f00830f2a049bb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextCrcSkin-DAMKP4uZ.css",
+   "size": 372349,
+   "sha256": "51734a44480b57e436748c56b026b44f3824968bdb78543d3b91262e79d34e71",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextDance-Dkc-7BAE.css",
+   "size": 101735,
+   "sha256": "76db74111a65a5102dbd02608a23a8e99f384481efcd15e24b6b07e3831c92a1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextDance-_IyOfr_8.js",
+   "size": 225452,
+   "sha256": "5de13a0595b935093e54b513d86b3064fdadb8e820c00077030ce7ac1dc2f0a9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextDlss-Cx0EeDlF.css",
+   "size": 60225,
+   "sha256": "36da91acb0b9f4923737a513973c3ca8155019bd69713ab8756e4d4eeff5b892",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextDlss-mXPGTcUe.js",
+   "size": 68182,
+   "sha256": "9c06946d859a4d442eef9939f1ef1d9ac90912aa63c8a821ff44567c16d37237",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextHome-COlRrZbb.js",
+   "size": 71175,
+   "sha256": "e414a031e7393190dbc9c1e3a9bc1ceb05b9e3cf30129db5b3b9034097913092",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextHome-qUCPrt6E.css",
+   "size": 19654,
+   "sha256": "bbb3c96707960b15be47a50fae60899e410258579f378f9d3716ba87a3da323d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextInstall-DU9ges27.css",
+   "size": 120545,
+   "sha256": "9e2713329c333efb393d8aa9e3292a063525647b811171a86323f77562dd6a3e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextInstall-DZ5bXHmE.js",
+   "size": 202016,
+   "sha256": "2737ceb4fe7463bf55ce236444fcd10f5d35c9b076ee27a45e0f26ca2c3586d7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextLook-928-_IVD.js",
+   "size": 271409,
+   "sha256": "b4188b3945ebe02f3ae0c5363e7562ebd39860587c4db90b2034bd3f3fffe63c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextLook-DakIlK8L.css",
+   "size": 127047,
+   "sha256": "f11941de07a868cf8d126d649cca129b40f676dbb547bad3b559341505fb4e9d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextMisc-BJCH9Zw3.css",
+   "size": 9799,
+   "sha256": "5c470ce1c5470fdcc492a4fdb670abe71641209a861a536ff2299635d9871a28",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextMisc-QHAdJ2SI.js",
+   "size": 51099,
+   "sha256": "87b273b928f8403b3663aa7d6ac701fa9de0f95d5aebd7b6113d82845eee9b4c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextModifier-5AAMwibj.js",
+   "size": 24778,
+   "sha256": "73ce4c9710a1b7467bd3c9b859e77739772b95e5bd6e63a5afbd1a3f24eaeaf1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextPerformance-AhtMuVWQ.js",
+   "size": 86982,
+   "sha256": "f25bebcc54ec8f83f648962319ba4ef0f7f0d4e8d6b0445c77ac0645f794b0ff",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextPerformance-C7Sqgnt_.css",
+   "size": 74581,
+   "sha256": "8c4278f9c589294a9dd684604b5b06b5dcd4030fc4d3f391d4101608c190c481",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextRender-CAclRNlN.css",
+   "size": 85957,
+   "sha256": "8efa7d9f7c6fa73e44fa19f51f4d48a46d0da06362d10157eaf65990618655c0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextRender-Cx9wf3RU.js",
+   "size": 238443,
+   "sha256": "399f4c154d8abee6b155b7c7e41f0342cfb18853f5ec85fa2d4ffab11fdb8a35",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextSettings-C2SKjoOQ.css",
+   "size": 71617,
+   "sha256": "95a2e4f089ed09ab39c31edb81903d9343c7c74c5e12c01360c910cd97ea6350",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextSettings-D_PcIbIA.js",
+   "size": 88484,
+   "sha256": "8662470cc89ca6a05e2a3654e855f004acf0ca2645736b6719f7eb13ebb6871f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextSpec-D9luPlOc.js",
+   "size": 21421,
+   "sha256": "87c5d3455dbb02ef858e0d0e62ec5e08ac01da52b1577bbf2ec556572e884a4f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextSpec-DR-6Addt.css",
+   "size": 22180,
+   "sha256": "5d3278ed6fdae1af14734386109153863651c2a59bd5fbb77be3e22be9ce8f34",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextStory-BrtVklgG.js",
+   "size": 374257,
+   "sha256": "cce8dc665a5bb258e2c6568546926fc2cd5e8c2a7114f23e1c1f644b73982e09",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextStory-D3aFB90-.css",
+   "size": 128869,
+   "sha256": "1fe8f6a082bcb0fd09b377f3fd71fa9572377f60d5f8afa26ea9d7358aa9653c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextVoice-CxOCVBPN.js",
+   "size": 177179,
+   "sha256": "b3a0a422747f781b81946c9f9e6440dbaa2a6932a939b5469422241dda6b072d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/NextVoice-D1HLnD7q.css",
+   "size": 70055,
+   "sha256": "ffe0bad365806e0b98bd1c3fdd9ee0bf39c8ef42acc09bfccbe322ffa552ec34",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/StoryPlaybackLayer-BfX2b_UT.js",
+   "size": 20355,
+   "sha256": "adf5d4c085d505d01c5684d23ba6613f9d413aa57d21f23acb226856a6377132",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/StoryPlaybackLayer-BjZIHP7T.css",
+   "size": 6505,
+   "sha256": "74f53ef5cef138a5b65f109dc22f67e6f55a38ca7d2ffc67d26f1ba434d7df27",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/anton-latin-400-normal-AUNGEG_V.woff",
+   "size": 15632,
+   "sha256": "8b71c21962cd08b95fc2186386b121d853de5f7e02db382ed329c5a80a04c4d1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/anton-latin-400-normal-Byf51wtH.woff2",
+   "size": 18612,
+   "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/aperture-uDUH6LrL.js",
+   "size": 408,
+   "sha256": "8b8b5eecbc8a5b2329f298f0e8439417fa3ed9c91e2ec93a98d521c65792ce0a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/arrow-down-CnHYqi0N.js",
+   "size": 167,
+   "sha256": "224b349f2290a5aff2810dbdd618c21b3bbde5c343f12b3d3fb24af7dc843bad",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/arrow-down-up-CubKq8a8.js",
+   "size": 247,
+   "sha256": "420497196cce56b1d5d735246170516beaa3eba73d7cf79fb83b847aaf00de25",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/arrow-left-right-B4Ym4n0_.js",
+   "size": 250,
+   "sha256": "f53d7942e50844f7b358aea8b57c93cb8b7137ad40773f07babed24129b073ee",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/arrow-up-DGx5jsmE.js",
+   "size": 164,
+   "sha256": "c87665e0313dad5a562db897f2bd36a974651c46621d1c81b86632d0a771b179",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/bell-D-rpsS4s.js",
+   "size": 292,
+   "sha256": "338637ecad615cfcebe836349ab684b4db990d7cc84619d93f6437677e06c3c6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/briefcase-D7oT-ie7.js",
+   "size": 222,
+   "sha256": "839e3356ddd2bdf3e558b5f71d44f9f7c7ee98bbffb1b9cc2064af2b891cb6f4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/catalogCountApi-CEyjxSvD.js",
+   "size": 248,
+   "sha256": "61857683f9522ba81ab228f0b751a479254b0fc73e42edbaeaf9e716618f26bb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/circle-question-mark-DCAzdY9E.js",
+   "size": 250,
+   "sha256": "db23c473770db110d2881ee39a6ecc5ce0f514556d4280484f61233fabf2301e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/circle-slash-CRcE0st9.js",
+   "size": 192,
+   "sha256": "d6971e93b2834686b8896b14e207bcea8c8b4facafb01cc7d519912532878f94",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/circle-x-DmfOXB4g.js",
+   "size": 209,
+   "sha256": "33b93209a4b7e83437a8236e12847b9347455cdec47b9f48a2d5df03d1c3200f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/clapperboard-DQuO0tlO.js",
+   "size": 362,
+   "sha256": "36f047c33e9183bf9da65a08861b8f91fb3942a744326a74269ae518be19bb30",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/clock-3-DNsZYHtX.js",
+   "size": 171,
+   "sha256": "16b7a4103015ffe38bb1daef81369af43af238f861d12c4fa2d9fb03a59c4e14",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/clock-DbN04NzM.js",
+   "size": 171,
+   "sha256": "8855ea6cf829d7632ede3c162a1eab17841984c119d65adeee88338a487c5d52",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/compass-BfCTUO3K.js",
+   "size": 253,
+   "sha256": "d78cce8d9fd3e570706f9d5fb286f384ffe41276095c02de0a24aaca92402f2d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/cpu-B0BwFoYQ.js",
+   "size": 644,
+   "sha256": "3f5eee05db1ae53e5c8a936e54658acaaecc0ab8a04ce3caec299f3750afa9e3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/crcDemoWorker-BUwPJzvI.js",
+   "size": 22017,
+   "sha256": "4e68fe4ebe8e3c8ebdced8d27c09f29f61b04c64a8bfd663623e76870f1bede2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/dlss5PresetService-Xhj6nEgo.js",
+   "size": 1164,
+   "sha256": "f45c4d604807887ea013fe3c7858bb5ebdc4f760b7f25493f519388c2ce50dfa",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/door-open-BHqjvac7.js",
+   "size": 374,
+   "sha256": "4e03ac1408f24f0960a7c0caf8432836c7e52ca87b0741fb6056f870023fee06",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/fast-forward-B_o2BKaW.js",
+   "size": 287,
+   "sha256": "c3e59d48110a75a7139c6e15c1cb396595eaeb1319aa8d12a4dbbc0e28e66f21",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/file-BzwzOIVz.js",
+   "size": 272,
+   "sha256": "ca70fbcd26f30d015fa964cac909d680ca08ca463c9624fc919bed5676e4440d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/file-text-DJqnFmJC.js",
+   "size": 387,
+   "sha256": "9faf55ea92793c18836f4853b340bda72fc159f393ac69dd4e2008bd9c5f552b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/folder-Dhdystso.js",
+   "size": 230,
+   "sha256": "aee75104e1c3f6ab51af680b2ca37cc997dd134fb4c5920b2d1ded196b0f3981",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/folder-minus-FADfY_Na.js",
+   "size": 577,
+   "sha256": "2fbd59ef89a4d2665ded8a8f7d0426adb51429a3b96c08aac3d2a2d45f591800",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/folder-tree-CSQPHpEO.js",
+   "size": 481,
+   "sha256": "61f04c7b86b3c9485c183bf1ebc65427bf06f75b96734b06e9dc113dc22aae39",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/footprints-Ce0mU-O7.js",
+   "size": 451,
+   "sha256": "762ee1f7ba299637574303f283792714e1e03b90f7dd239f8ce33d5bf8335fa3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/gamepad-2-DpDg-REq.js",
+   "size": 623,
+   "sha256": "4dff515e91d27c5f8a24e68a16d05815db3362c29d6bdea81f409413bd8a7712",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/gauge-Lo69Zjc-.js",
+   "size": 178,
+   "sha256": "156365d8f7e05a017b38be67512d5d5c9ab38771d7a48367e79dff308e761aba",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/gem-Ddao1wcc.js",
+   "size": 336,
+   "sha256": "23bec43575a5afa7e1402e605cbf60ac70ed023123980f874614075a22995bc0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/graduation-cap-B_wro-WE.js",
+   "size": 334,
+   "sha256": "a818e28253849cc8f8cf8610cd70516f4e2f02f78c7beda8f582ded5e7db822c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/grip-vertical-DkY5vdst.js",
+   "size": 373,
+   "sha256": "1cc6aab0b165258c7f0e82eab456bfce6d72ba12d7cbb873eb358c136bae3f75",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/hard-drive-B6ph9Vkp.js",
+   "size": 390,
+   "sha256": "5f2695626e96afd0ed0fbd4522a31491c5896d763242e2250120b16cf3366c48",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/heart-lnTOHKoA.js",
+   "size": 260,
+   "sha256": "e1d08750488f663cf98f33b7eb9e0231bca2faa025f394daec89d7909a5a76ac",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/image-DLkozWNt.js",
+   "size": 271,
+   "sha256": "e7ce0fadeaff5f2d6a27ba835b8740e1a3152b7fce2eaf35f1b091d1d4f6334d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/index-Dg2C12ZC.js",
+   "size": 1228938,
+   "sha256": "a145ae75d3a4557b7a0dea7ade9b0ce699b86890450f96b8c82b8c879bbbbf03",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/index-_coD4HH7.css",
+   "size": 431122,
+   "sha256": "37a1ec386acb8ce805ae50f8d92f77eca51ba817c487c2800e897f5df7692f8e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/info-BnHghwek.js",
+   "size": 206,
+   "sha256": "28f3fc6c4247ae1e87a7dcaefa1aaf80691f2c6709184e15953f53d30eeab9a2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
+   "size": 5328,
+   "sha256": "522f5827308102a9c0ea7860b5a11306043610ecf03d150ba32056a06e8c56e2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-400-normal-ugxPyKxw.woff",
+   "size": 6976,
+   "sha256": "67c9cc7864b4940dbfb246c7b452c1de8e96f140f334d363fcdd87dbfeadab72",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-500-normal-DJqRU3vO.woff",
+   "size": 7024,
+   "sha256": "d408a664dc721f614e6346e09f3f32b2837005db28f5e4797ce8dd19da07e4ea",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-500-normal-DmUKJPL_.woff2",
+   "size": 5356,
+   "sha256": "26c9ed511def1f0fd3d1b5fe6d5c0c594d9ef8dd2435d2ff240ea265a416b6e4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-600-normal-8K4wrrwR.woff",
+   "size": 7020,
+   "sha256": "658b2246b9d068b64c9f2dbea7af4faa1a58c9428664ae5507a7306f3999895b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-cyrillic-600-normal-EVf6-Yzo.woff2",
+   "size": 5384,
+   "sha256": "b450f960a0d29846370fc050b6183727d2075a2bcb1c5595c99374bf083b5a83",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-400-normal-B9oWc5Lo.woff",
+   "size": 5664,
+   "sha256": "09f89e8369d7745ac5fe92e62a9ea13f66f40fd95b5495fac014c54b3a1ca6cc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-400-normal-C190GLew.woff2",
+   "size": 4228,
+   "sha256": "365b7a8eaff022b13ed0561fde3890a04a30507d773ecd5adb3aca8e766a285c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-500-normal-D7SFKleX.woff",
+   "size": 5720,
+   "sha256": "89656e472646bf4d52c23d499fa2e467ad3ee73447fda24eefb96e176b1312d6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-500-normal-JpySY46c.woff2",
+   "size": 4284,
+   "sha256": "5b6dee4610cdaab7c4218c1692aa9a536414010eef4e5b3cfb25f45007811bcc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-600-normal-H7WoG9Et.woff2",
+   "size": 4308,
+   "sha256": "de02415369898d9aa2d9f30379b6c201fc1c0a7017589d973747d993a68f709b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-greek-600-normal-mc2nkWzM.woff",
+   "size": 5700,
+   "sha256": "5d78d0d7859974f41fc49b1cae442e25575016670c5946c2d1317661c4a728ad",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-400-normal-6-qcROiO.woff",
+   "size": 27496,
+   "sha256": "658b9ee07b0249cf910a8d6f3d812d46c962bae81d7379a0355b1db35c61586f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+   "size": 21168,
+   "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
+   "size": 21832,
+   "sha256": "cb182feeed4d798ff6961d3c79f7026279448fca0676438aaecb21f3fc39553a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff",
+   "size": 28208,
+   "sha256": "a270dd0bf13d91053b8999b7c120ffadb59680cfd63fe1a6b388a13bf2809fe1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-600-normal-BfsvjouI.woff",
+   "size": 28180,
+   "sha256": "3f4ad0687bcb0edc596c7c85138c5140ba3a9c5a3ce2ee944f27608c0f18bab9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-600-normal-C8RAYTDA.woff2",
+   "size": 21860,
+   "sha256": "400c6bfda18d5d14acad1c15d6dcb9f8e13c015e7286317e0b9a482539bef147",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-400-normal-Bc8Ftmh3.woff2",
+   "size": 7336,
+   "sha256": "505dfba8ecbe77e82765f36d317ed7ef4ac42719dc5f4ae68d1c483fd22d0d14",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-400-normal-fXTG6kC5.woff",
+   "size": 10128,
+   "sha256": "e7131bbf591e1ed9b74e44e162f6a39affa00ac21654cb683585d085733f6355",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-500-normal-Cut-4mMH.woff2",
+   "size": 7528,
+   "sha256": "879df9319f1cbf633bee1dd489e376a9e1e8c458f4abddcfe381cb83b5e6b027",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-500-normal-ckzbgY84.woff",
+   "size": 10336,
+   "sha256": "8006c29f8ec53d12d281774d669a02a70b599590d110ff1a4b4a40a6fd975676",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-600-normal-BfB_LPfz.woff2",
+   "size": 7512,
+   "sha256": "90899aac1c15552c028fd205376bb537a2a5205164fe8626efabad77d7260c20",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-latin-ext-600-normal-DObL3zCW.woff",
+   "size": 10316,
+   "sha256": "7f5fbd7caf6fefa665e65015225fea76b59d425a7bc4645dfd77e6eb7db35ea2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-vietnamese-400-normal-CqNFfHCs.woff",
+   "size": 5372,
+   "sha256": "1dfe0f740fa86409034058e49474b01126ae9ea8c1ecda905917b90d57f03b00",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-vietnamese-500-normal-DNRqzVM1.woff",
+   "size": 5476,
+   "sha256": "6b14186bc983291a126aa8d6d9c3044415c968262279eecbb9bb194f1daf7800",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/jetbrains-mono-vietnamese-600-normal-OWROknRo.woff",
+   "size": 5476,
+   "sha256": "1e3421e0f17174374ea4b6103d2f0118cf914c36004ca10cd4b092b8390ee6ed",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/key-round-CiNwiXXs.js",
+   "size": 357,
+   "sha256": "75dac89b16ea2585c4554a67d5a10cc7d5949620ec8ff21979d042780d4ddbd9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/keyboard-DGTRLs_V.js",
+   "size": 813,
+   "sha256": "e32e7a78d5bbc603549e94a9402dd60e5997bff9e526195b2eff028a1e46448a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/layers-DnmIuQBw.js",
+   "size": 423,
+   "sha256": "e9659c72e2eb50cdd1fea895583fd630a29d57ea6f68c563e978138ce71f17a8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/layout-grid-VdWBhePF.js",
+   "size": 348,
+   "sha256": "49114606cd1c8ebf3b90c6b8738cca694193f7fcdd82def677d626e4dac64859",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/library-rmUsf2co.js",
+   "size": 232,
+   "sha256": "4a7c67dc07bc097d69b6af22b78a26152228fad301f813d714ae41d7d2d8ad93",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lightbulb-C2x7Fbht.js",
+   "size": 288,
+   "sha256": "8e7029cdddac38af90759fb534ad94eb0c7b8f510c45737e019d5a1b0a9c1054",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/link-2-DZteDtmR.js",
+   "size": 450,
+   "sha256": "265b86675e05fcdc5c7f9295cfb30a229808217ed03fa268ce52f1606ad4e4fd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/list-DwRnffNP.js",
+   "size": 304,
+   "sha256": "d8339287c14e51614a5f0cc6f93efc56da3c506c0f90144b865a68b04c27b10a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/localization-BUS8h_DW.js",
+   "size": 5129,
+   "sha256": "27dba38e172144424a8310b393ea6e1956bb466f99d4f1eafb9a60e4f707f6df",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/locate-fixed-Ckum4ZQE.js",
+   "size": 405,
+   "sha256": "7ab186ed22cf6c1fbb8eaddfb9839985ee62a080467886e8c1a7500a8ad9300f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/log-out-CAgfw3Kp.js",
+   "size": 232,
+   "sha256": "147d971e1da4cc40108794d857f82bcbe62a740c530a297d38e5e76b2f7927dd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-100-DLPe7tEt.woff2",
+   "size": 67824,
+   "sha256": "8a804d2a30d6ec4a46bf49ef31fb90940127b7e08a5a27bce1fcadd8b1f77b20",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-101-d3VsZKWT.woff2",
+   "size": 61676,
+   "sha256": "f1b94ce82489e69921536589cc6e076296698952b18052e3f06239b302b62cc4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-102-ClzJuLq6.woff2",
+   "size": 64028,
+   "sha256": "57c4273e102463cb5a16e23b4c35a2d9bbebc7fdb6b01307a8ab4a8b9b4b3e24",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-103-DuDnQ6K-.woff2",
+   "size": 67936,
+   "sha256": "ee40ae51d56d94dfde5dc94c2938e75543a8b77826b3642d92be454eb0d41199",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-104-kPGW3Eem.woff2",
+   "size": 65168,
+   "sha256": "99f4d24fefee0022dc34549ca7df2b67d754d64ccd93a3c71d3ebea3e4c70aeb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-105-BzD54h-0.woff2",
+   "size": 66360,
+   "sha256": "76ae6db02dba58a22ac96d1f17e325eda80a4802e9e2244dbf58e151d1eae43e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-106-BQ7fIzlx.woff2",
+   "size": 65272,
+   "sha256": "934b1bea5b3ffcafece589bcb68759ae7072a3d53b73aec3bbce5bf8629b65bd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-107-D8tDfFHI.woff2",
+   "size": 64504,
+   "sha256": "d1e784c369f2a393f84b059dc75be54362adfffcaf48bc93487f0003b30acd97",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-108-tGhkpwep.woff2",
+   "size": 65240,
+   "sha256": "09bf5fa33a71399fa8e2cbedb0628a75d3ee8e90e3dad9f7451eff696fcffb71",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-109-7SMVSrly.woff2",
+   "size": 63712,
+   "sha256": "7c151ca31e0d3985bac61dc74845d2f481e4407ac1f84446dcb0db7967e689c3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-110-_uDKrFed.woff2",
+   "size": 62920,
+   "sha256": "596fad5f0a62b0641c0cf231142a1bddb3b0ec0a762b370550814fbb4b180ea0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-111-Bio825RE.woff2",
+   "size": 64856,
+   "sha256": "b60f4be538417232acdad206fa81813a59f83c77cb958e234e3e368b13473a8a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-112-D2ee0i-C.woff2",
+   "size": 61368,
+   "sha256": "326cf9f60a0c5aec39d4d075decd4c01f6049fab46d347a0b0cbdd52acde5a23",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-113-JPFVDrga.woff2",
+   "size": 61232,
+   "sha256": "476e7916f1cf1f67bf09f641147f42dd80eee0277d85ae603cda634158ee3114",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-114-BcfxYA4w.woff2",
+   "size": 59640,
+   "sha256": "87ba6bea1a37f3810c0f0d3302d5e611572db8baee30a2f5b62f96a37495fad6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-115-B1HeeOsd.woff2",
+   "size": 57040,
+   "sha256": "531f80be14010bb54e7e2bdb46da82a4ae646398104338fd17c610fa5cfeec73",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-116-hY12tXpq.woff2",
+   "size": 54464,
+   "sha256": "584cdbf4b40c7edb9902ec475c8aef82cd40198ffffdccf1d4c606256af8687e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-117-BvuZwmre.woff2",
+   "size": 53384,
+   "sha256": "04337d979f64e6ed6ee37eee65996c97d70b3214cec0da1f8e16c150cc7da9a8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-118-tzvs_H7j.woff2",
+   "size": 47400,
+   "sha256": "09be8478062ebc42b8d569f4a1087064eee81d372cdb6c4e642f29f29dfa6553",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-119-J2DWuYDN.woff2",
+   "size": 36592,
+   "sha256": "5c02815906e8d40d54a4085e86a8d785a4a64afb9dc7f013ef4d776d7763bd19",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-21-pDubCJV5.woff2",
+   "size": 30620,
+   "sha256": "a28e2cb2ff66daa3e85e922afef0ee548c22bf833e258d482b29e6f3c88f9e56",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-22-ChAPMpqp.woff2",
+   "size": 69140,
+   "sha256": "ebfc11dd161a09280276f0740a9775ea2e749444d28dd2364dbb416223229009",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-23-BBx3oNpT.woff2",
+   "size": 64020,
+   "sha256": "a7c89167f6e70b3a1a1637b1ff516e7e60e515c86e751e9853e756191d9ba3bf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-24-CYt-Oagk.woff2",
+   "size": 65632,
+   "sha256": "2e259c5c81f78aad31045a513267b302a058e58aea7a7aaea1da761379e36c85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-25-Cx3j-ZUv.woff2",
+   "size": 63224,
+   "sha256": "eb32801eae6f91d196f1031d9db0c30b507599a370e9f9f92ae5ca9c9bd7b1f4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-26-B9AfZ3LL.woff2",
+   "size": 64708,
+   "sha256": "07dd9cb77921ec639ddac30f517e084c829fcd507c6c55eb8d5537b01f162000",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-27-Bh2s9MNE.woff2",
+   "size": 56100,
+   "sha256": "c49bc3fbebbb265e82cf8370c21f9a3d202c5f01e2f468a062fc8be37e8f2831",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-28-C02JPoKP.woff2",
+   "size": 53568,
+   "sha256": "61959932555aed26d63a5a28a965097c716b20a653bcaf061d92daa21f7333ef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-29-T_tbUGhk.woff2",
+   "size": 66432,
+   "sha256": "0d4722fd2121ab837a2cf0293a10e6e20e339a5f4f864b5dc8dae5a1cb783a69",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-30-DMfyNzhz.woff2",
+   "size": 70980,
+   "sha256": "2860bf9c12d68db289e20046642f70f0f3b126d8494b2c072b228c36eec612f4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-31-DFfdzbkg.woff2",
+   "size": 56564,
+   "sha256": "08f4148a74e72cbedbf7080282c2eb4c1974b75ecf0e37b29caf8060fee07805",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-32-Bs1fz2iW.woff2",
+   "size": 54208,
+   "sha256": "3885f08eeb1218fb724e29157b35cc65dfbfa26d2f6ce355d9454536b9f39620",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-33-cpB96OkZ.woff2",
+   "size": 59140,
+   "sha256": "f4461c09c6796f27149799b462bb6a070543a5df503655992ad0de5ee71104a8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-34-BhinPYWX.woff2",
+   "size": 53988,
+   "sha256": "3d9c9167667e3715bdaab7d49f594355f60fc9676bb9ac06dad7aa73e2b2536e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-35-D_njRQqA.woff2",
+   "size": 52940,
+   "sha256": "d0766b468d48edd367d71449242a621f89cbe31dc89917b1600638510d521402",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-36-DqXlLE3t.woff2",
+   "size": 57224,
+   "sha256": "f73af83014ce4e13474a1866342926489ed0b049db293fb509e2f59a0492cf9b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-37-j5LbvMph.woff2",
+   "size": 57600,
+   "sha256": "4307aaa64c8ac8751a7f5dc72c843c6a4eedf8f54fad5f729cd35c15a10878fe",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-38-oO4jWdKm.woff2",
+   "size": 64668,
+   "sha256": "5593c47191d76988bc48265e9931dd543867d50e420ecd950109d475bbdf5e02",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-39-CabsX4rw.woff2",
+   "size": 63012,
+   "sha256": "226585a1c44943013f21a85e1225e08f56a486a9a9853af626768e6f16adf570",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-4-PatS3YHh.woff2",
+   "size": 7164,
+   "sha256": "ddc08df592cac9358b399f3c722b23faa31a4c60702b7d69897df60dfb412ac5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-40-yrLg3C3e.woff2",
+   "size": 59080,
+   "sha256": "6bd02c8b9e55be20e04e51f320ab050467864051ae6b01abd2447d6ee457dd85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-41-DBXmCQhc.woff2",
+   "size": 46152,
+   "sha256": "cd6fae6b4204e8908edb542e5140651042e589fcd16867a909e0512216d45289",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-42-Bqij_UiQ.woff2",
+   "size": 55072,
+   "sha256": "1a5f6217a249c4c0df16239779e57de359688e76cd4d16247c0aba9d7c95ac70",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-43-D3kp0Ntc.woff2",
+   "size": 53104,
+   "sha256": "2c1fb7f7e6793b4b36ac0ccae5909013ad792634d2a4fc7990f596f473b03c5e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-44-B_BNGvK4.woff2",
+   "size": 59308,
+   "sha256": "0317396309f5574533ac2be1b1db65889a6f591b1a1899f30c113d9531de0173",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-45-CZc0cQWs.woff2",
+   "size": 70952,
+   "sha256": "2629f41f5e8964c2dcbc52021f35d0c706767abf2d4e58c1940bb5502cf808d3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-46-CHQX5Kd9.woff2",
+   "size": 63380,
+   "sha256": "ac3840040c050028eb80cf9b9cbc3c7097e6aa296e73a9bd30a46ff00bc7f144",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-47-Ci8gLrHA.woff2",
+   "size": 71336,
+   "sha256": "e932da0a16ae1b3e703b09a4592103c5bb18c4ca29962bc2f1583637799abdce",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-48-run3ugD3.woff2",
+   "size": 59436,
+   "sha256": "a5a459ca12ba964f72b687b3fe6672e38dddd1d2684f087e8a0c8d3bde2e7a58",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-49-DgfiUb6u.woff2",
+   "size": 63308,
+   "sha256": "73aa5e1ec152b73c1190ce3d7b95a36fd249678c4dd70e108873a923c8a0f0a9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-5-B0CtGbX_.woff2",
+   "size": 17948,
+   "sha256": "bf0bfa459cd6518023b4474475b2391044cd6b880f7976594053c0b0cc705755",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-50-CdCG-POr.woff2",
+   "size": 59392,
+   "sha256": "f2ecf8946d44d09501a5b0e6d94f3fdec10fe10baded548798f16ed82f1c0b77",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-51-L2okeQZ2.woff2",
+   "size": 52856,
+   "sha256": "5e68f24c0b1acb90536eca132ea29f3c72c42ad1d0bb87e4cb08db0208d230ef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-52-BZAqyGJW.woff2",
+   "size": 63088,
+   "sha256": "563833cfd2b5471384579da1b71263d487def99c0e5ace163485eeae1988fa39",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-53-B0xWqLeU.woff2",
+   "size": 51864,
+   "sha256": "8ceb577045fac08f4e7a09f0e40486da956408b253e2f6c9ba34cf49dd6ab2b2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-54-BZVQX-EA.woff2",
+   "size": 62272,
+   "sha256": "fd74a69d8c02aba2c48827583f3767380631714de5039415b8d50d60ad23fa63",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-55-093mkIUJ.woff2",
+   "size": 54088,
+   "sha256": "e7d0e02d0759a4c25c4a4e9c413f6b2ab7b1ffef9d6fafbf08f5a6947878d584",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-56-CbhWG8G-.woff2",
+   "size": 61604,
+   "sha256": "446a6e43be2ab21177d5219c1a373d89c3941e7f3bf23ae1c5e9e0886a576794",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-57-pLQuvo6c.woff2",
+   "size": 60408,
+   "sha256": "8fde2dfe464e488bb2c2617622d95f79c91ce2312683d247d1e4b107e6770ba3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-58-BHhoY50x.woff2",
+   "size": 67032,
+   "sha256": "9dc42b8048be03c684f8e1e4eabb51aa34f63899748a7afba333c65a4f758719",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-59-D1_6DuIQ.woff2",
+   "size": 55748,
+   "sha256": "27589d42233f450394d45e2137ffc8fb37e8d8b78049855c17e0925ad6dbeded",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-6-BnAelmYU.woff2",
+   "size": 12004,
+   "sha256": "1e58fdc3be0dffc422ec958b02b5c7bc33a32fa2e8442a05c08efca661f60965",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-60-HDBIuLTZ.woff2",
+   "size": 47852,
+   "sha256": "3021f9f43a38ebf913e0d956c69dcff62eeff8e2c6c15f2edbedb9698747e830",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-61-C-c13SeU.woff2",
+   "size": 48476,
+   "sha256": "1769110a7734eb8d0eb1b642ed0b9eaa00f1c247e88c2280c0b1e6a1807ef940",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-62-kHRVOhZ2.woff2",
+   "size": 72924,
+   "sha256": "de72c385d287e63bb9191dcb6b987b6d8a63035171b54dc8b236f7688c72dff9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-63-C0MCsvFv.woff2",
+   "size": 60856,
+   "sha256": "ca306935afe359331f33db55586d1da1dd2a7964c475e382b5b97e28114d5494",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-64-DZekguCj.woff2",
+   "size": 49760,
+   "sha256": "db66ebea759c4074f1b75690c1205e8c8ef630ef61accbd981dde654d2acc891",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-65-CtP6c3IU.woff2",
+   "size": 53864,
+   "sha256": "6948e7df85843b14cfe04a57e7bb6678391eeddd2ba64b79c8b9498e84be05a9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-66-DLVWoMSf.woff2",
+   "size": 60204,
+   "sha256": "cd7f5190dc3f432a5082b464bad0666590e2ad1e2cc8b22dfda3878e41f8ed43",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-67-BVuOnayH.woff2",
+   "size": 66112,
+   "sha256": "621721c00fb1fedfc194bb272ddf2a5d5f32a2d62d604e243f1c31b2a20b328c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-68-DpxQ6Mnx.woff2",
+   "size": 51444,
+   "sha256": "b7dd445ebde789d0675fe39e72509716089b52a20220aee0c27585aab82b292b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-69-qesBxLmC.woff2",
+   "size": 66744,
+   "sha256": "03d70d473b899e0dfccefc7f4f22b0634381a7521d046c2d40da1b1047906c06",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-70-BBt1xN7h.woff2",
+   "size": 50056,
+   "sha256": "557b430d6f37f248cdc5089f1d5341b690788e20f4f4bae8aa93c738ba393671",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-71-BWqZacwB.woff2",
+   "size": 55448,
+   "sha256": "fce68c0590d4571c14a248be1d73a1d2ba13994f79894f28a24eb2891fc077c6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-72-B1wP_Yst.woff2",
+   "size": 59932,
+   "sha256": "093d822793929f3bbd9fa51da24fc97b38a76ac1c143f175e91c33155e4a7b8e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-73-C99T7jNZ.woff2",
+   "size": 47412,
+   "sha256": "2e3d172696a86a7a5206e170147f6c46a520bc1195def097c69d287e81f2c6d9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-74-DrUTsWBe.woff2",
+   "size": 68292,
+   "sha256": "156c9651fc3b703b1e9cdef9800703444f7148900cdde6fd1bd0017eb29d4b00",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-75-C4M5XXQe.woff2",
+   "size": 57660,
+   "sha256": "7b6ba2c8f16a75069037c10b7bf64a7ca23142c573fb8e878228b38f55fe8c48",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-76-Bq8spVWF.woff2",
+   "size": 59740,
+   "sha256": "0f69f38ee64e049a4e5e62e3607d9e2bf735b155a8148d05178f677d9f710914",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-77-D9vNupE2.woff2",
+   "size": 48064,
+   "sha256": "fabfa44383e497c5ea5e58965477eab317a8df5362084b9889cb8ebd37b716b6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-78-D6th7Gnu.woff2",
+   "size": 62192,
+   "sha256": "71e610b3267884b481f22ccc7af933c5927bef19291332d9d7a8d639c631a0c8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-79-bezM85cS.woff2",
+   "size": 52508,
+   "sha256": "650563722991c98055f3d5802ea19d0100de3df3de688e0459cb67271853c98e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-80-DD8pnhG2.woff2",
+   "size": 40064,
+   "sha256": "5f01f48ac5d9afe60c424d6c60cb46f7e607307f5ca0045b307514a8e646ae76",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-81-N6jtSyBs.woff2",
+   "size": 51816,
+   "sha256": "6b087bf2c126daf4c31d0065e7222f6d05fc25d65465cb9660bbd5dc81c908b9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-82-D6c180bZ.woff2",
+   "size": 52876,
+   "sha256": "b790dfa07c9db8df4ac12afd735f1aebdd12a0a3b6fa2c100a5c618bdb03f889",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-83-em17AadM.woff2",
+   "size": 55388,
+   "sha256": "2807734d16712e415b3169d6c1483fd7a208faa5a1289dd0b1d26176a118a907",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-84-CJ8gdrMK.woff2",
+   "size": 39280,
+   "sha256": "fe295739ff6fc12ab3c0a961ed46b282377afe1bfbfb3d069a92f5251a8da218",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-85-9PPGO1eB.woff2",
+   "size": 28228,
+   "sha256": "5d9e81438638dea672677f40bf77e12e49cb3d046a004697091b20a8a4ecd8e5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-86-CjWPf-u5.woff2",
+   "size": 22332,
+   "sha256": "987fbe45ddc06133760ab6df9b7f2e212cbc2cfd4219dd0156fefbc03a986d66",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-87-8D_X_yOC.woff2",
+   "size": 11480,
+   "sha256": "ddcb8e10c63804e3e623f0fe54164f294405bbd6e4e6a8c1aed2d87cb69dfc4c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-88-9vtKFPBx.woff2",
+   "size": 11112,
+   "sha256": "e9968bcc326844b723fc3b4679f64c7b90d92ddad6a616d697fc70bab19129cb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-89-BhE5jAKX.woff2",
+   "size": 15084,
+   "sha256": "5c07eb971b1fd560a6709ddb0301c3a3aa823acb78b0bda2a18e3b1804e44bee",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-90-D2Npfm5E.woff2",
+   "size": 15748,
+   "sha256": "5ab3067113365a4499cb3a0f1ea24737c31daef3ae3a5b394023271db147402c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-91-C6Ft1-Eu.woff2",
+   "size": 12636,
+   "sha256": "81d552290f2bfd9774c86a11fcbf94304bb62d162699aa312fc7a3cf7b6e705e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-97-CaExyQP9.woff2",
+   "size": 9768,
+   "sha256": "d80bafdfe62dc6c9dc3f16813da65a7fb97fc19412b77e447eb7a6dbf62b328a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-98-CPoVbsUd.woff2",
+   "size": 18816,
+   "sha256": "660c3d16e661127b1ec7e57ea1fe3944cf97e40410db27c61973aa10029835b7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/lxgwwenkaiscreen-subset-99-ZUQZGVgH.woff2",
+   "size": 17236,
+   "sha256": "80fd591c92b285b0fa1f431c4434483fb97b5949c816c35853bbcb684c9e3f78",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/message-circle-ixHzbS3D.js",
+   "size": 243,
+   "sha256": "98f61fa156408a85b6b05684e13ca8fce25a30a13350d9d8f2e6727869940ed7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/message-square-text-Dxkgt9Vi.js",
+   "size": 348,
+   "sha256": "61600da8f9ee7359e599f695f8b4af26cff76024eb5e6bc27c669445ce2a3059",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/mic-vocal-FaUWSkIt.js",
+   "size": 362,
+   "sha256": "c508df000f20407dec28da520f55bcdf0022e4feb1f27de55ea583cbaf72daf1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/monitor-DMizNOA7.js",
+   "size": 856,
+   "sha256": "d9711089980d8d53e015d9ec182beee365d77580286ee5a232c475770f5f6b7e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/move-CVwcqqPz.js",
+   "size": 322,
+   "sha256": "63a8613b3cb8e4854641f3426e145252f40a25e29f7b615e012d3862b392febd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/move-horizontal-rsfWT6pT.js",
+   "size": 212,
+   "sha256": "a4a53ddd01896b3fab9b83412f98a5703bbb875b7a7dcdf65e1634b0ee0ec3a9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/next-misc-DIBfGzQB.css",
+   "size": 19738,
+   "sha256": "268212530992a7acc307d0923688bf830a50f00e10d27e3ccdcdcc66440df89c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/next-mod-CII9dCsL.css",
+   "size": 28188,
+   "sha256": "70a71e61a92c9fbd35b7c7f7ba41ca9aa52ac316cac36ffcb74e094dd33846c6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/next-render-sjtCy22h.css",
+   "size": 2020,
+   "sha256": "f88cced89e6a0e229393f4a231d30f939899cfb5035d540ad4c6feec294d66af",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextAvatarFly-C_dhmhar.css",
+   "size": 2230,
+   "sha256": "ceb6755c6a5a3785bcc7837d4c47930b0f2410e1eebd0983b64864e2bc8bf30d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextAvatarFly-JclnV1Ps.js",
+   "size": 2416,
+   "sha256": "f027b93834a055b971701008ce23cc61d3d4e6260e3bea24c2aeeb5e438d1b0c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextBench-DviGt8y4.js",
+   "size": 3376,
+   "sha256": "53b95eb305ec276511967889ffff29a09db85531aed3f570f87cb7cf524518ea",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextDeleteDialog-4YbhL8OS.css",
+   "size": 6131,
+   "sha256": "4982443176443d375620a39c9e3b370b785814ba14b2aa8bf29c5b9f9c1820fc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextDeleteDialog-ChwXHCSc.js",
+   "size": 9130,
+   "sha256": "a9827942ecce5260cf1da4bf722ea412127f35c92f32e320710018e4a24db06a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextDemoReview-BTNy7-Xk.js",
+   "size": 9079,
+   "sha256": "ae8d708260d6d54ab0cefae63c4866a7a7cf430cf7864050005266d243b561b0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextDlssData-C98ASpmb.js",
+   "size": 42173,
+   "sha256": "11de692b83708e6ebf65288084ebc426f93f574dca6af5a9a1784fd6890411cc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextDrag-CKXRN3zN.js",
+   "size": 3706,
+   "sha256": "3e731021dc8df6597028656bcdf9276719c7614cb70e82ba182d696f9030a4ee",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextFrameBox-CphB13e1.css",
+   "size": 832,
+   "sha256": "6f7e51d3a31b146df56fdf496fa2cd92459745a038005a213dd2d0fae7e81db9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextFrameBox-YnvMiwvo.js",
+   "size": 2788,
+   "sha256": "e7e98e3eb5282dcf51ac4c69234da46b050802d353913012f45caf2066448a68",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextInstallCover-Cw0fFq6p.js",
+   "size": 2531,
+   "sha256": "d00a7efe64e9a7ad75c10cf7476187664954f234b6cb0b1a6ec545f60e40d419",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextInstallDemoPlugins-B3F-EJtu.js",
+   "size": 24402,
+   "sha256": "b8736e834c5e4f447a13e60a88d91281f6e1d4f3cd4eff1383bd072e250a6011",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextKitInterval-pvtS3f4e.js",
+   "size": 5443,
+   "sha256": "6823d8f3a0a6f046101b6e9bd1c001ff32db8f06a4d26a21cb4edcca7d6e5a86",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextKitMover-B1J6W5n_.css",
+   "size": 2785,
+   "sha256": "3dd70a809ffb53bd2ec27fae53b1f0b3e8cb86c98753c3596bfad959fa90b645",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextKitMover-D4Psrogd.js",
+   "size": 5595,
+   "sha256": "871dc9b57ed62fe63fc7f95bd63b852d8ea969046ffeebd4b70833a630157f0e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookArt-2YCzizpO.js",
+   "size": 35211,
+   "sha256": "af53f0cd9bbc3681703805e0506812e82b94c54794f2765c774cb615dfd12e91",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookData-BOESaD1I.js",
+   "size": 24518,
+   "sha256": "42195ee63e8d84aadad91cfd51e4a6c3c53ad922cea72eee99debb11c06d7f27",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookIcons-DZGOiJ97.js",
+   "size": 53360,
+   "sha256": "8723c1c6e406af0b97880b1fd7d638e5521400c470ecb5f95726e0308c3c3258",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookMotion-DyRScnx-.js",
+   "size": 424,
+   "sha256": "f1074ccd4fa248cc50ab58c2a2d191be7c96c26961de49063113579bc0792a79",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookParts-BW9P43W3.js",
+   "size": 9662,
+   "sha256": "5709c53ce65da2cb50dbf75689c18efb2455ea2ddd1d1f46d4b4f6531da13f85",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookRequest-Ce5DyZWR.js",
+   "size": 18324,
+   "sha256": "c3a18e1b8cae3bee24b9c584fc252f40bc6f56d65a7ed629ba88447b5d6be735",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookStage-C394pnon.js",
+   "size": 27320,
+   "sha256": "b1d0d126f79b4a22f84fe34a0d3c17681fbc46248a51631a842ada07bf14e8d1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookStage-OYRCrx_W.css",
+   "size": 18309,
+   "sha256": "70b7b12a334ed41b9e2f919664203ccb21d07e13d38b3cfddb74c8c8f61e8d0f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextLookStageDemo-COkzf78z.js",
+   "size": 37622,
+   "sha256": "1e2cb5350a6d0b400ed839a6c8512d279de1dee798502373551e5b2cb1971277",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextMiscLive-C2_8bIBU.js",
+   "size": 3273,
+   "sha256": "b32dc8ebf072b9aef964df476d9e0850185b61130835eb8912a79b87bc5e122f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextModLibraryModel-CniLLMtR.js",
+   "size": 3021,
+   "sha256": "8a798b3ef0522a30264dbf95352e54b3ed2259e5bfa18b8dfaf61fc8250a421b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextModLive-7Lmz9Evt.js",
+   "size": 26179,
+   "sha256": "bd76f2a55c46fb89a83f478302312d83749a7a38f2993a537ebc174a85c3561c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextPerfData-BIgq1UXy.js",
+   "size": 17734,
+   "sha256": "60d86041273786707fa66802aef48d0096638b2b985b128307a67eaaf4321ec5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextRenderParts-vS4c2oBi.js",
+   "size": 494,
+   "sha256": "9a44f4085baefc5b3e9dd217937eb6c04e066af4356db969f8c1d1e210e3416c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextSettingsLive-rk9zymaD.js",
+   "size": 9809,
+   "sha256": "7c24410301d1be83ff051d2bd15cb2cf2407e589c0376084a22babd85d482e98",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextSpecData-DXflm8gN.js",
+   "size": 11551,
+   "sha256": "9c8d1492ee05e17c2ac0a696cf2427fedf64936f8bece4f4108370b7741229f2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextStageButton-CcLQ2Weu.js",
+   "size": 1939,
+   "sha256": "b2fd6fe5cfb2d5f4bc9abeab344f65b879528b2f170cc81686d66262cf38fd68",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextStorageDemo-ClH3n_kB.js",
+   "size": 3911,
+   "sha256": "35a9f93754baf969cc94b26a0023f632b1f95c21bd29b7fa3ed174a86087a205",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextStoryDemoFavorites-CJXHJBiA.js",
+   "size": 33198,
+   "sha256": "2dc84bf940b03e25e804143aa212834e4b0a7af1e961ecac419060fc9c543f91",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextStudioLoader-ByZkrqAu.js",
+   "size": 2440,
+   "sha256": "a8c0b365045747c0b5654c6b8c6872753e010c1182049c5d3b9ed70264eaebfb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextStudioWorker-DBF6e5Ih.js",
+   "size": 62633,
+   "sha256": "1a0f7dcd45f64ebc3cf79c40a6b63373fb6be84423df995e36107d3c834d476a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nextVoiceLiveData-D0EDgkyA.js",
+   "size": 6265,
+   "sha256": "159f5ca20c71e5992d8a782f12674861209599a8f915481d2675a8602fddeb60",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-chinese-simplified-400-normal-Ba7eOkfT.woff2",
+   "size": 1142552,
+   "sha256": "95e3633b6a98f764ba3adfb54504a0cd4799328c009adf9081d6c1850f9c4c78",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-chinese-simplified-500-normal-z_irmif2.woff2",
+   "size": 1159128,
+   "sha256": "885f52ca6a25fddde7641eaf9cf6d6fd9e8f1a454f99f77f0f1be1be0c6470a5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-chinese-simplified-600-normal-CI4uXaOp.woff2",
+   "size": 1162352,
+   "sha256": "578fb41a3dc2817b703611ad94b5c27dac96a3907c9d6b843c513217b562e1a2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-chinese-simplified-700-normal-DoUziBww.woff2",
+   "size": 1172244,
+   "sha256": "e1df51edc00bce27b58044e829fb8ec6accc8a5daece475413de90d52818845c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-chinese-simplified-900-normal-Di-dyiBb.woff2",
+   "size": 1122948,
+   "sha256": "0380a1ccb0eecd59c160306a76123f60f07c60794846db15bdd22ee96eff3a4f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-latin-400-normal-C8q2FS1w.woff2",
+   "size": 13304,
+   "sha256": "2a75408e073f2d7e03e14c24f25fb093571b73a030f2f483ae256d6975e930d0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-latin-500-normal-JVPArRf3.woff2",
+   "size": 13324,
+   "sha256": "7da09260d852c84bfe25e5be0e3a3193418d69eb55fb8763aef8553b1d9cea79",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-latin-600-normal-D5ts6k_I.woff2",
+   "size": 13272,
+   "sha256": "d1fffa4c12444d2e1bc5f6534825258c3b9ba81e275abb02f4e6c05f6d03eaa6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-latin-700-normal-BzR54Sjf.woff2",
+   "size": 13416,
+   "sha256": "79a7c3f1ddff7c79ba3eff8556ee7acc7f3c95259f3982b34a711b6de5fbd6a7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/noto-sans-sc-latin-900-normal-DBVNDsAU.woff2",
+   "size": 13132,
+   "sha256": "f3d87b8fd1461250be9f429bdaa6574ee98b1bf93e17009692f74ab900935de4",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nunito-latin-800-normal-D-J0wlBY.woff",
+   "size": 20360,
+   "sha256": "0ca02785f0bf8aaabada9adc9b4e2bb4952e1c641fea02d12f34608ca89fe904",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/nunito-latin-800-normal-Dz8SOQK_.woff2",
+   "size": 16520,
+   "sha256": "2363d3ed037283ebb961e8c4b4917e40a8bc8853cf9965cf1ea7b4daa1df630a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/package-open-_iLh7tUm.js",
+   "size": 581,
+   "sha256": "b8fd9d3e1953c612fb49c7e09be9f4d6131507fb8ee9946cf7fb6ef806d97132",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/pencil-line-CvqgjNev.js",
+   "size": 320,
+   "sha256": "a29e65f9d349271172c93be07df8cf27a678f5581035b6dde858c346536c6525",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/pill-j-wDFAl_.js",
+   "size": 215,
+   "sha256": "1f44aa848379384c7e0bcf60ee729766a3543ae9d91ea00c972c3ddc7492b032",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/pin-C0Jpf4bL.js",
+   "size": 348,
+   "sha256": "6dd06cf3dbfd91aedccd28a988d1f054ec8a02d5b48fa1acf30c59bf985af4e7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/react-window-cV2Ir1VA.js",
+   "size": 8733,
+   "sha256": "8ee227d6eb22e7ab2c9b3a8cdd4841742ace02171ec38ab2a0a25cd5c9b13496",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/save-B-X77xmQ.js",
+   "size": 329,
+   "sha256": "dd4d7c63411d1f8fcf4d021173f33deeb51c351b9d829bf1fe7d674532e7aa51",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/scale-Ctf4IdeC.js",
+   "size": 540,
+   "sha256": "367ed7fc85052eb8ba576d8929b4a80e4d00046ded0a1706e92a368e0a27e816",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/scaling-CdZklxid.js",
+   "size": 288,
+   "sha256": "7a4e7e4345db361ac27de1bc15da7e94b59aa6c94c156525c043c7e4c158835d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/scan-face-HzZ5ZP_P.js",
+   "size": 423,
+   "sha256": "ce620203da216ced6990dd745d5d4858d50dbf89d56739aaf02f9bdcbfa2e486",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/scissors-9n_PFL4q.js",
+   "size": 313,
+   "sha256": "582d4b3cc947721f65e1b524bb9f223484a0f832294acb9ad403b6cce0fe282f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/scroll-text-BssUNvl3.js",
+   "size": 351,
+   "sha256": "fc79b1243734c9697ceaa9f8dba9d4c07944009dfa5a44d402b4fc6215a3527a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/shield-check-CQa35LiM.js",
+   "size": 322,
+   "sha256": "573ab0417d0549985aabe3eeee44a0e04bfa0cca962e30e5501a64f992fb5af7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/shuffle-Bvf364tI.js",
+   "size": 385,
+   "sha256": "fdc128d100c10c5a9e0ae20a0fc186a05170bb59f6b0430eb3c35629fe503409",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/split-DAftSmX0.js",
+   "size": 1490,
+   "sha256": "7a115ec213c237ae832debff6ee3be93af43b65344c3df4eee4c394e443ddf41",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/star-ClH0dQSD.js",
+   "size": 474,
+   "sha256": "5a918f71e965ea104f924c0c23b90c82964564b1e167686445cae141ea72b208",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/stethoscope-C8TG9JCo.js",
+   "size": 1856,
+   "sha256": "2bb3be4dd5f20f5bae049277e7a86f73c19e1b5fbc32bc50b08cf3d1c9982d4d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/sunset-DPFCJtoK.js",
+   "size": 941,
+   "sha256": "2454cec894a0431852dfaa8fd00af8f51a27325d86dc3edcc8b6655d6c8530f1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/swords-DmxtkZ5E.js",
+   "size": 552,
+   "sha256": "29a9a2623c3d5ffaaec4392dc9d7b136c1ba6a7508c9a12d75bf8182161d83ec",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/timer-DdysSPWS.js",
+   "size": 240,
+   "sha256": "45d5ad092536323b9a8304ca93d350dd426aaf1f919ff01331bb5273f263943a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/tokens-BINQROHi.css",
+   "size": 11035,
+   "sha256": "9932832fb41d2d91f811d916cae965185505b8e8f97263aec46ad9c0d7de444a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/tokens-BfXdicIb.css",
+   "size": 11321,
+   "sha256": "de812b3ae22faffb4f0e0da53037cdef831b31afdf3ad2a7b6ce4f73e1f6c364",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/trending-up-CWrmFQ0w.js",
+   "size": 2521,
+   "sha256": "c20d72844aad7e1a3b10488e7ee4da0ed9835867f110c7b983fc794745dbc4bf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/unlink-Cmbehlh5.js",
+   "size": 530,
+   "sha256": "298f83e5f97dc6491d1038d0be4fa4044d6f64191a9810460aefc3a9511abfdf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/unplug-Bz55N3kL.js",
+   "size": 442,
+   "sha256": "84f74d53e36645518c6ca8c2033e75375291a221e62ca78728505c6e19c58aec",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/upload-C13ShyRw.js",
+   "size": 232,
+   "sha256": "2e34743ab6d012175d8c695bb0cbce23dce73a498ee76a13711a8111f021b86d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/user-round-DtKQWDDn.js",
+   "size": 184,
+   "sha256": "0abaeb65337b2398a7611e02cf9dc8c223550f35597b59aacd4028288aeaf57d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/user-round-pen-CZ4LTEo4.js",
+   "size": 351,
+   "sha256": "a0c5cf28f6869cade8918e55d18e4d5527dcd6bc4dd7c85020ef39b8befe2271",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/wand-sparkles-CKOwqYSh.js",
+   "size": 515,
+   "sha256": "14c3ed2b56b15b05cb074507500e3daf2d74aedd96effa267621dea7a8cce84c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/assets/wrench-Btm9COO9.js",
+   "size": 305,
+   "sha256": "40d75c62c906e47301785e1ca5a310955c1f35409bbf0a4a7db0cc3d05126a92",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/crc-skin/face-danya.webp",
+   "size": 9478,
+   "sha256": "7bd0995f2c786f519ab53043cd346f02182ba7ed4d993cccf4b7b326e50994fd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/crc-skin/jjs-serif-preview.woff2",
+   "size": 7816,
+   "sha256": "615274f9926ec19934a97378f5b4c278d9cf8a5439ff2f12a91c01e7330a144b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/index.html",
+   "size": 475,
+   "sha256": "f9f26d8fbb88f77b0888c32e16cabed26cd86a7e86496b0793e23c1224d9ace9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/NOTICE.txt",
+   "size": 371,
+   "sha256": "640ad154a18cc3512687cde0f925a5d4a93171e010ba2f8ccdd40aa5a044251d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/jetbrains-mono-OFL.txt",
+   "size": 4524,
+   "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/jjs-serif-OFL.txt",
+   "size": 4552,
+   "sha256": "c50ad7c07da97f3e31a5a0fbf206a1358d26d23e1f4ab71357a1784b8e97b54d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/lxgw-wenkai-screen-OFL.txt",
+   "size": 4301,
+   "sha256": "fe4ddef88d2705569740a4b6c59e1a73315e1a55fb0a0d054bd791977681f8cb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/lxgw-wenkai-screen-webfont-LICENSE.txt",
+   "size": 1108,
+   "sha256": "f4264d4d1be71aa1b7578525b7a1eeef4b8f1635e1785ad3af35310954fabfa7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/licenses/fonts/noto-sans-sc-OFL.txt",
+   "size": 4314,
+   "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/scene-covers/avinoleum.jpg",
+   "size": 255865,
+   "sha256": "e6d6da18c49a530dbd3c81f554cd49b6a5b746614fe2445620e44fbf8fb1a11a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/scene-covers/dreamtrain.webp",
+   "size": 287062,
+   "sha256": "1d5a3626bdbe1c0857f5881bb553b487639513a15f0228c9897373a4f35811d3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/scene-covers/hsr-showcase.jpg",
+   "size": 179087,
+   "sha256": "8108b0692bd2177f6b4814de77dbefe637dcf46fe50ed88155607c3dcea706ce",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/cyr-1-face.webp",
+   "size": 15968,
+   "sha256": "c7bd1131013b8b59483d10f9c9da98efd99b061f1deeb1a5f50ded38f064be61",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/cyr-1.rig",
+   "size": 1756215,
+   "sha256": "b7df82f5138b668cfc561614530a1570b44847afdce74d92e010abfc87be1607",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/cyr-1.webp",
+   "size": 493110,
+   "sha256": "a9e9e34b712fda62d8145acd56452e331250d10c198b45797bc5efaa315e828b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-1.webm",
+   "size": 483735,
+   "sha256": "4de24b8566126a91c0a2685ea0f409cd69cec2c2bf9aedb24e3df0c9617c6542",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-1.webp",
+   "size": 54590,
+   "sha256": "09883842433762942b0d18966b7bcda3c79fe0ad80bc0abe490dc916e8f88122",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-2.webm",
+   "size": 865170,
+   "sha256": "98874ab49f9d3986f583c01901e30e85667f2aa80238f27985bb24b133a62feb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-2.webp",
+   "size": 77784,
+   "sha256": "c7963c0f670886943c6e8fcce2917816b518166d9e8a4cfb8f88db1b4187c0b5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-3.webm",
+   "size": 322742,
+   "sha256": "348b3fc1ee2c73131fb3ca3ca7caab3673155d87465eb99ba382d29623ac6d12",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-3.webp",
+   "size": 49808,
+   "sha256": "b4a8ebb0c66e1dd5f41d7ec526dd520953b1ebfeecb432d15c6541e80e87d52b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-4.webm",
+   "size": 398220,
+   "sha256": "013859863c99fd58978936084db3ceac4dce65887bc7d61f014646423a8a9f12",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-4.webp",
+   "size": 48856,
+   "sha256": "12520f49adc2e3b9b5eb6846c7ff60db30de4a4bdcbf3ba58d86f187ef3bfd7b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-5.webm",
+   "size": 290497,
+   "sha256": "72823083216cab32aaa5d70cc54c6d7a1d32c7832df8a8bdb0ba9c524c13dfb5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-5.webp",
+   "size": 40742,
+   "sha256": "0816a39b0ece72fddfd7ce8267c617d1eb54597ac633315562f748067b346284",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-6.webm",
+   "size": 334977,
+   "sha256": "72b322de59a60f330b9610e077f2024e8c751273149c4a0e6e2dd725c0b6eb2f",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/cyr-6.webp",
+   "size": 42910,
+   "sha256": "70e78b5029107131216292e1ea70b086467e67a4ff5bd623b1a743acc03d2b3e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-1.webm",
+   "size": 285407,
+   "sha256": "9314d4f33a283fc58ed1312ca4106a639eda5ef822db0a26fe9410e04a5b2d77",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-1.webp",
+   "size": 27192,
+   "sha256": "05fb370c80a7d38eb1f4beef01c07c2d9593c96382001097fa241070e0f9465c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-2.webm",
+   "size": 227736,
+   "sha256": "8e9cd8c5bdd75e394651724e9b2ac12d04aa490e56ce3320a061cceba40e4aa2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-2.webp",
+   "size": 29634,
+   "sha256": "0c8be52a471ef806a2b22b3f7ec073dbae70ee8a4a3e81823cb0cbc51b9da99a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-3.webm",
+   "size": 209077,
+   "sha256": "962a3041ef9c362eba1930658ec5edc8dcfa50a792620f706276b993ee823ea3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-3.webp",
+   "size": 30138,
+   "sha256": "5e2f3b596cc8b77fa70663ea791edbd4254453b553e30107ded67e0985ebdc51",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-4.webm",
+   "size": 253663,
+   "sha256": "505aee7ca8128d5d4b08d3e9c685d1e62d6def9c125481ed24d6381cf1c94db7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-4.webp",
+   "size": 30428,
+   "sha256": "bfd9a5b778469e9de89d637a7ec56eeab4f4d211fbf202acfda399ccfa4ff811",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-5.webm",
+   "size": 313377,
+   "sha256": "045cab4ccb1dee849d1cd14dc07c47cda54ab2e4324f7790be47fa20f95d98a6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-5.webp",
+   "size": 32556,
+   "sha256": "82311d1ebb44704d8da00abae45cfedb12ac6de70b2646e1cc22d2d7668e9fe5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-6.webm",
+   "size": 301169,
+   "sha256": "8f0cb8372819f153b0a712b9a1babb429ac38baca85bacbfeb8d4c5f5963bd6e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rbn-6.webp",
+   "size": 31368,
+   "sha256": "add48e8a166badab38a035cbac19afe3936b627db3a3f093d181f700a5d621ab",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-1.webm",
+   "size": 236121,
+   "sha256": "580dedad5899c0992218e7b345e1c5dff59c5bb42e0a6ee3d1c2b4d968bac3e6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-1.webp",
+   "size": 26938,
+   "sha256": "cf6ac70c567ed877d54b920990131b007fa46d1817e712dde69d7db24a3e8a9d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-2.webm",
+   "size": 278650,
+   "sha256": "721c2edc6837d6777c3db1bf224dd32e544f97eb2750f68ffe46e736cfffdee7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-2.webp",
+   "size": 32534,
+   "sha256": "2547a9443e1d0c313c12f486e9b0cf557d11842a3613fb91087c1f664254db56",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-3.webm",
+   "size": 314837,
+   "sha256": "c4504bb7d8098ba214a8cffa78cba4361e4b6fd32c0ae8ed6a937f47fb7021b0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-3.webp",
+   "size": 29894,
+   "sha256": "3d4725498e6d03dfbd3ab3f269c6109f9348c0d27f6970a3b7371427a9b165fc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-4.webm",
+   "size": 263797,
+   "sha256": "513b8ba68cd43de063345135ccac3b6d5e1e5e6844349d8c0f2c7d6fe9214f23",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-4.webp",
+   "size": 27942,
+   "sha256": "2a86c59ebf31a47630560e9b22718bd0d7260c7b85da0f7d7be2769b4b3e1eb6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-5.webm",
+   "size": 239608,
+   "sha256": "1485ee03d3570d87e51a13f2ef8bf4e93d811bd4d0ef0b348bc589edb09d33bc",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-5.webp",
+   "size": 32256,
+   "sha256": "171b90f7891b1e74d7ee65508c4c7418558493e417f9576b7c65574c409ff1da",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-6.webm",
+   "size": 235123,
+   "sha256": "a98ad4d820f6f54608f67f55cf384b8e83156fe3aa445724b98489132ffe00f8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/rml-6.webp",
+   "size": 29850,
+   "sha256": "2eb87856007a93069cd71101b39d7f0224d8952d4387d0189b221b61a7bde05e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-1.webm",
+   "size": 277342,
+   "sha256": "fe0b4648ba2f0e249e4c63c0e45617d40d7658307232f903128f9cba840a0eb7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-1.webp",
+   "size": 28358,
+   "sha256": "b05cb46cf956a3f0e88f97c251525e11ee73ec126e4211f0818bce826ef731d5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-2.webm",
+   "size": 250996,
+   "sha256": "fdc7a9c512bb0a84fc510bded33217c56f87f0f58222cb978f20e6f240d9bff3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-2.webp",
+   "size": 27784,
+   "sha256": "c29db237be4fbcfaee8dd14484e7a2f0b0c60d9090c95d1302c51c65eeeefc70",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-3.webm",
+   "size": 201154,
+   "sha256": "fc439cca7a8148c63f4843917417c750e75cfccd5507cbf61d45a047c240955c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-3.webp",
+   "size": 27408,
+   "sha256": "6f16f6a61523451eec095a25f581987c0a7c75074c34bf776003673c607d4c88",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-4.webm",
+   "size": 432687,
+   "sha256": "73f010b7d6c1e1e650987a510fb668da44b9d7824cb66a3eb1bc9471121a571e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-4.webp",
+   "size": 36560,
+   "sha256": "4ad05bdda45fc4bbb9e800410630e0f6caf129a20300b4715a53d3cc852c9e42",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-5.webm",
+   "size": 187559,
+   "sha256": "bdca01fe44bce0333062456d42d63939cbd6a1b44bec3327aafb4e242306bdea",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-5.webp",
+   "size": 28258,
+   "sha256": "926ca7f37054f5e27baf69f55c23968b478623029a879f04733fa212d8eb3ef7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-6.webm",
+   "size": 293640,
+   "sha256": "6cccee9642da306626b3cf174f587eadb6fd7b93affd0d60c2628034ae5d1713",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/moves/ysg-6.webp",
+   "size": 31130,
+   "sha256": "d02ea3404c9315abf1914ebd73da21758347b9e251a87de4408893491589e3a0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rbn-1-face.webp",
+   "size": 25580,
+   "sha256": "da344d64ca53ed514c02f6c13c220669737601f93ce359f96eee8cfb390530ef",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rbn-1.webp",
+   "size": 167124,
+   "sha256": "3eb9f14798ad36c7e37598382c324082fe53cdb33d4ffece70cad6c115277cdf",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rbn-2-face.webp",
+   "size": 24474,
+   "sha256": "a179d35b4c421267f488e6729c222cc8e2e013eb3d773069bbed0ef4b98a4ea0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rbn-2.webp",
+   "size": 143826,
+   "sha256": "5ea6e836f9d4d3088a0a24d56f708860069eebc52bc2b230a281ef7c5b56a3c8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-1-face.webp",
+   "size": 23178,
+   "sha256": "b5dc8f25587863e4567faef7378e7d03480df6f233e625f2797f4ef44d36bb2c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-1.webp",
+   "size": 216966,
+   "sha256": "b5a0878c956e415b5acd0b25366175cc3e4673f2649259111df20fc1ee0a1ace",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-2-face.webp",
+   "size": 20962,
+   "sha256": "e5fa4be085e3ee0e382f30facb416dec254f9f0981ba23ed2d92d175a175cd10",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-2.webp",
+   "size": 146608,
+   "sha256": "7e997576f6e629a568f98df2cf229cc1c19e148fc58276782ca472a914e9e790",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-3-face.webp",
+   "size": 23132,
+   "sha256": "3f5d34f5a5d4f413e05564cf5d583ff02fddef66821aba1149f6e9faa1b20aeb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/rml-3.webp",
+   "size": 165040,
+   "sha256": "b6a151b45ff554382046ad10db511fb4061036c51ddc87f5a0937ef5184f467a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-1-face.webp",
+   "size": 23492,
+   "sha256": "e6a6ad7dda498bbcf9d86ac5eed1c718164440537291609ff98b3a7678730cf9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-1.webp",
+   "size": 134824,
+   "sha256": "cffc8d6aaf48a792b855fc87ce065fa21e5c2003e32c9f72018435af783cb5c5",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-2-face.webp",
+   "size": 21916,
+   "sha256": "56f8ffb36b3bf4ef4abd9fd3680ffacd85f232a204b7800ced3b4b9417d64e6e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-2.webp",
+   "size": 137256,
+   "sha256": "eb642489c1ba94288bf985e4c808525cd4a9d1400649d30ab5acaae4688b0879",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-3-face.webp",
+   "size": 21354,
+   "sha256": "739b9d227102b91da71b254062e9e38bdc97e85bb219e27afcb779b55d34b0bb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-3.webp",
+   "size": 175452,
+   "sha256": "27493844949ea6e2572a472afdca5731dc3afb302b091d45b2ca2ff6a82f01d7",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-4-face.webp",
+   "size": 19758,
+   "sha256": "f53fa3bd81a4a0b6168018b056db6386dd6578d5c88f07e0b4837d85e8b8812b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/studio/ysg-4.webp",
+   "size": 154470,
+   "sha256": "f28d0013cbe4f12cf92596ff8749c87c9402a9a621f870379794c591cbd906dd",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach.json",
+   "size": 758,
+   "sha256": "a19904677e977b2a784b325e4b4448ffae4d4d77707fa7666d89ed107704f4b9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/.gitkeep",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/avatar.png",
+   "size": 2461874,
+   "sha256": "124c90ccb9cdf5c74fb970f601eb29b16ef98432e2cb55681e168661582bf669",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/background.png",
+   "size": 1650981,
+   "sha256": "b34f85d71faa4c267d16953b97e59aa042d36e0bb4c083d85bb20ac30e6e5f2c",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/background.svg",
+   "size": 1736,
+   "sha256": "ef2060bfe3f636bd17edc1b7de874044c61ec12187cedede10760d9b8396dd94",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/home-hero.webp",
+   "size": 42470,
+   "sha256": "f33db4aa1e6d28fb3b6a5395a2dfc9170a77f7a1d30ef9056b47fef2a22412a0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/home-idle.webp",
+   "size": 45328,
+   "sha256": "68b2a4cee2d4f6e795b498912965d6891e4752d0987bda0bcd068cc5dcc3aca9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/daniya-peach/sidebar-avatar.webp",
+   "size": 45896,
+   "sha256": "cc2e7ced2d30a129bb126443e4f8d8651adce6c727f7d545023cb48143f4a0d3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/dark.json",
+   "size": 745,
+   "sha256": "78ef143257b50f81883fc94cc9a28bd5918e5086fadbfb46d0bae35fe2fd1033",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/.gitkeep",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/avatar.png",
+   "size": 2326619,
+   "sha256": "461d47a705c73178c4414ab4371c642bc3095d095cf8a1c36b998f561876ca8b",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/background.png",
+   "size": 2029142,
+   "sha256": "69bf4db0f05cb938ba3783c97b3071fc2765bec1f1cb12d70e085a42c69f8165",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/background.svg",
+   "size": 1729,
+   "sha256": "260f9e96f849fca85c2caec6091a5795e582ba7b1390ccfeb19bbd60f2e1e1a6",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/home-hero.webp",
+   "size": 42470,
+   "sha256": "f33db4aa1e6d28fb3b6a5395a2dfc9170a77f7a1d30ef9056b47fef2a22412a0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/home-idle.webp",
+   "size": 45328,
+   "sha256": "68b2a4cee2d4f6e795b498912965d6891e4752d0987bda0bcd068cc5dcc3aca9",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/sidebar-avatar-v2.webp",
+   "size": 30524,
+   "sha256": "725ac1cfb0c0daf4883158ff1b4d9db93b6e3ca3782fd56dd3f40e786afadb7d",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/night-studio/stage-v2.webp",
+   "size": 89478,
+   "sha256": "765731ebeebe6d42501bfd6dc09fc2db7a70b7d81e653171c83df235b89fa6e8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/about/cover-day.webp",
+   "size": 258510,
+   "sha256": "63e4f95a4cc78810ae0fea0fd31fe4a3df71a0b77e733a5492b62260270191ca",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/about/cover-night.webp",
+   "size": 258510,
+   "sha256": "63e4f95a4cc78810ae0fea0fd31fe4a3df71a0b77e733a5492b62260270191ca",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/boot/gate-day.webp",
+   "size": 92954,
+   "sha256": "579931a81fc4ab2b41ddbe3a4242b90e6d72610da96557ea7e5a1d3d9d70e83a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/boot/gate-night.webp",
+   "size": 79764,
+   "sha256": "d84d25e54fc913a43e38067c298cb6b5f99a11a01eb2e9554505bb0c4c1e68b8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/boot/office-day.webp",
+   "size": 150856,
+   "sha256": "f80079da82efedab6683a13b22a62f9b05749efb34f9302cfa6a5e3d39514aa2",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/boot/office-night.webp",
+   "size": 180096,
+   "sha256": "56b32f8d07c1143c22436fba9064b96bfe70552adaafe2ffc3e8c312de93dc2a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-banner.jpg",
+   "size": 1757548,
+   "sha256": "9ab3e5da26e52bec7c1db7e1462961449c745c48867412357904cff79b5d0932",
+   "parts": 1
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-1.png",
+   "size": 413531,
+   "sha256": "28e0e6ef7210b678baab097dc5c81b58fb2f19bc08253c26fe946ad4a9e1ed9e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-2.png",
+   "size": 304011,
+   "sha256": "f7f6db339db29494d0928a4fa47ed286c0c5f55af35a8a9c93e98711016e3193",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-3.png",
+   "size": 387881,
+   "sha256": "4784470838da80dc1a7716fadef5f639932428491b1693f9ed2d883ddda1b7b0",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-4.png",
+   "size": 370020,
+   "sha256": "045f7a1ae1352943f22c2b9d2423e76053e50fbad702e559e159ae9cc1eb3cf8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-5.png",
+   "size": 426745,
+   "sha256": "aebef3c034a97208d6504f6e49fee9bc8ce15340370f9e0281cc3178a3ca8dc8",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-6.png",
+   "size": 339238,
+   "sha256": "aebb0ac87740335af537ee5098c7a88165ec62125deb155099101a2a4f0c2c37",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-home-hero-7.png",
+   "size": 284697,
+   "sha256": "3b26ca8d341a4f5b05492e93217f6d2586cf56d1253b1004ecec47aefbd57d39",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p1"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-hungry.webp",
+   "size": 48074,
+   "sha256": "72e2c4f9ed1e759994c300c56904ad125a592b22fc3a6375f21146ebdb42d02e",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-laugh.webp",
+   "size": 41730,
+   "sha256": "7d63112a835f5c8cf0c391c0326d7f5ac8eea2f52933aba6d71b9a488c28b0d3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-no.webp",
+   "size": 44434,
+   "sha256": "47230ef2d1d7c23d3aa292015de04a0448f8ac55d8409f0a0513442178b788e3",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-phone.webp",
+   "size": 40618,
+   "sha256": "6f8a0ed348b8672d054b38ae77928a035c05a374f1dc079f8307d8b1d960a6eb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-proud.webp",
+   "size": 54030,
+   "sha256": "d568598d1b32bd9b1b0f65e045137a24ee8e117a3bdef03fe700858a2052d02b",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-shocked.webp",
+   "size": 48848,
+   "sha256": "93df6a81b20154b904553eeca83d637aa3300346b599982c58d003865f49bfa1",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-smirk.webp",
+   "size": 44996,
+   "sha256": "76c9d560eab127486861ccb9d2aa381d555cdbe0c83e1d8b7b99aebec313aafa",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/daniya-sticker-troubled.webp",
+   "size": 43976,
+   "sha256": "000ab8538dbeecdd2b6d2464c9830b928ad5c866bad2cf77ea901d4dde477f33",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/web-dist/themes/shared/physics-mannequin.webp",
+   "size": 36396,
+   "sha256": "f508534df84784d1914fb0e16c0b58d9e2b128dea700b7f30f5c2e11b41460fb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/zh-Hans/Microsoft.VisualBasic.Forms.resources.dll",
+   "size": 25352,
+   "sha256": "756728b6ff905faec0391ce6408710322d512ce22ab63fb484a88849928330eb",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/zh-Hans/System.Windows.Forms.Design.resources.dll",
+   "size": 264464,
+   "sha256": "dbb98cf2f20680344b761c46a74a804782c789d7c04290b56b94f96d5cc6a535",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/zh-Hans/System.Windows.Forms.Primitives.resources.dll",
+   "size": 16184,
+   "sha256": "7f6b9d2ed8e93eb940adb21c8571a867172b21e34839c142cff65bec7bb6c08a",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  },
+  {
+   "path": "JJSAtelier/zh-Hans/System.Windows.Forms.resources.dll",
+   "size": 323896,
+   "sha256": "0f2ee691f76c09dcbcccdaf38b4df8261e44127feb947dbf1e8055a1e52b4871",
+   "parts": 1,
+   "ref": "com3d25-1.0.4-p2"
+  }
+ ]
+}
